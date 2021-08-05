@@ -71,6 +71,8 @@ string Name;
 
 ## Tipos de variable
 
+**Cuadro de variable primitivos**
+
 | Tipo | Descripción | Rango o valor | Ejemplo |
 | ------------- | ------------- | ------------- | ------------- |
 | byte | Representa a un numero entero real positivo. Este tipo de variable utiliza 1 byte (8 bits). | 0 a 255 |byte number = 20; |
