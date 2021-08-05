@@ -110,6 +110,8 @@ string Name;
 ## Variable valor por defecto
 Las variables primitivas al declarar la variable sin asignarle el valor automáticamente por defecto tiene un valor.
 
+Anteriormente, con lenguajes como C ó C++, cuando declarabas una variable y no le asignabas un valor, ésta tenía un valor aleatorio, por ejemplo 36271, lo cual podía provocar problemas, si olvidábamos asignarle un valor a lo largo del problema.
+
 ```C#
 int number1;     //por defecto asigna 0
 float number2;   //por defecto asigna 0
