@@ -224,7 +224,7 @@ Para poder imprimir o leer string de forma literal se debe utilizar el modificad
 string filePath = "C:\temp\nuevo_archivo.txt";
 
 
-//Para poder imprimir correctamente una ruta de archivo convirtiéndolo en literal
+//Para poder imprimir correctamente una ruta de archivo convertirlo en literal
 string filePath = @"C:\temp\nuevo_archivo.txt";
 ```
 
