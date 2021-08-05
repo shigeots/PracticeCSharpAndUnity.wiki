@@ -87,7 +87,7 @@ string Name;
 | double | Representa a un numero decimal. Este tipo de variable utiliza 8 bytes (64 bits). Se puede agregar al final la letra "D"  en mayúscula o minúscula. | ±4.94065645841246E−324 a ±1.79769313486232E+308 | double number = 5.5; |
 | decimal | Representa a un numero decimal. Este tipo de variable utiliza 16 bytes (128 bits). Se puede agregar al final la letra "M" en mayúscula o minúscula. | −7.9228162514264337593543950335 a +7.9228162514264337593543950335 | decimal number = -2556.02; |
 | char | Representa un carácter como numero, letra o símbolo según la tabla ASCII. Este tipo de variable utiliza 2 bytes (16 bits). El carácter debe estar dentro de la comilla simple. | Símbolos de la tabla de carácter ASCII | char caracter = 'A'; |
-| bool | Solo puede contener dos valores true o false. Se utiliza para condiciones de lógica. Este tipo de variable utiliza 2 bytes (16 bits). | true o false | bool isReal = true; |
+| bool | Solo puede contener dos valores true o false. Se utiliza para condiciones de lógica. Este tipo de variable utiliza 1 bytes (8 bits). | true o false | bool isReal = true; |
 
 >**Tips**
 >
