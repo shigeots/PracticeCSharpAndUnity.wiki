@@ -15,7 +15,6 @@ La asignación es asignar un valor a una variable declarado previamente, consist
 number = 52;
 playerName = "Armando Carpa";
 money = 10.50;
-
 ```
 
 ## Inicialización
