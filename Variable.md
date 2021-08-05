@@ -69,4 +69,23 @@ string name;
 string Name;
 ```
 
+## Tipos de variable
+
+| Tipo | Descripción | Rango o valor | Ejemplo |
+| ------------- | ------------- | ------------- | ------------- |
+| byte | Representa a un numero entero real positivo. Este tipo de variable utiliza 1 byte (8 bits). | 0 a 255 |byte number = 20; |
+| sbyte | Representa a un número entero real. Este tipo de variable utiliza 1 byte (8 bits). | -128 a 127  |sbyte number = -120; |
+| short | Representa a un numero entero real. Este tipo de variable utiliza 2 bytes (16 bits). | -32.768 a 32.767 |short number = 10528; |
+| ushort |Representa a un numero entero real positivo. Este tipo de variable utiliza 2 bytes (16 bits). | 0 a 65.535 | ushort number = 30000; |
+| int | Representa a un numero entero real. Este tipo de variable utiliza 4 bytes (32 bits). Es la variable tipo numérico mas utilizada.| -2.147.483.648 a 2.147.483.647 | int number = 100000; |
+| uint | Representa a un numero entero real positivo. Este tipo de variable utiliza 4 bytes (32 bits). | 0 a 4.294.967.295 | uint number = 180000; |
+| long |Representa a un numero entero real. Este tipo de variable utiliza 8 bytes (64 bits).| -9.223.372.036.854.775.808 a 9.223.372.036.854.775.807 |long number = -11000; |
+| ulong | Representa a un numero entero real positivo. Este tipo de variable utiliza 8 bytes (64 bits).| 0 a 18.446.744.073.709.551.615 | ulong number = 11111000 |
+| float |Representa a un numero decimal. Este tipo de variable utiliza 4 bytes (32 bits). Se debe agregar al final la letra "F" en mayúscula o minúscula. | ±1.401298E−45 a ±3.402823E+38 | float number = -2.5f; |
+| double | Representa a un numero decimal. Este tipo de variable utiliza 8 bytes (64 bits). Se puede agregar al final la letra "D"  en mayúscula o minúscula. | ±4.94065645841246E−324 a ±1.79769313486232E+308 | double number = 5.5; |
+| decimal | Representa a un numero decinal. Este tipo de variable utiliza 16 bytes (128 bits). Se puede agregar al final la letra "M" en mayúscula o minúscula. | −7.9228162514264337593543950335 a +7.9228162514264337593543950335 | decimal number = -2556.02; |
+| char | Representa un carácter como numero, letra o símbolo según la tabla ASCII. Usa 2 bytes (16 bits). El carácter debe estar dentro de la comilla simple. | 'a' a la 'z', '1' al '9' y símbolos| char caracter = 'A'; |
+| bool | Solo puede contener dos valores true o false. Se utiliza para condiciones de lógica. Usa 2 bytes (16 bits). | true o false | bool isReal = true; |
+
+
 ### [Volver](https://github.com/shigeots/PracticeC-AndUnity/wiki)
