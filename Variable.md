@@ -216,7 +216,7 @@ string textString = "Hola mundo!!! \n Mi nombre es \"Francisco\"";
 ```
 
 ## Literal de cadena textual (Verbatim literal)
-Para poder interpretar string de forma literal se debe utilizar el modificador el carácter de @ al inicio de la cadena. Esto permite ignorar las secuencias de espacio y también permite crear string de múltiples líneas.
+Para poder interpretar string de forma literal se debe utilizar un modificador el carácter de @ al inicio de la cadena. Esto permite ignorar las secuencias de espacio y también permite crear string de múltiples líneas.
 ```C#
 //Se va imprimir lo siguiente:
 //C:    emp
