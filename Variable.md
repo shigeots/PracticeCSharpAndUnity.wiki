@@ -177,12 +177,12 @@ string textString = $"El precio de la {productName} es {productPrice} dolares.";
 string textString2 = $"El precio de la {productName} es {productPrice + 60.00f} dolares.";
 ```
 
-En C Sharp (C#) tambien tiene otras opciones para realizar concatenaciones como:
-
-* String.Concat
-* String.Join
-* StringBuilder.Append
-* LINQ y Enumerable.Aggregate
+> En C Sharp (C#) tambien tiene otras opciones para realizar concatenaciones como:
+> 
+> * String.Concat
+> * String.Join
+> * StringBuilder.Append
+> * LINQ y Enumerable.Aggregate
 
 ## Variable tipo var
 
