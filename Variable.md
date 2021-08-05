@@ -89,10 +89,22 @@ string Name;
 | char | Representa un carácter como numero, letra o símbolo según la tabla ASCII. Este tipo de variable utiliza 2 bytes (16 bits). El carácter debe estar dentro de la comilla simple. | 'a' a la 'z', '1' al '9' y símbolos| char caracter = 'A'; |
 | bool | Solo puede contener dos valores true o false. Se utiliza para condiciones de lógica. Este tipo de variable utiliza 2 bytes (16 bits). | true o false | bool isReal = true; |
 
-**Cuadro de variable no primitivos**
+>**Tips**
+>
+>¿Cuándo usar el Tipo de dato float?
+> > Puede usarse en situaciones en las que puedan existir errores de redondeo, y requieran el uso intensivo de procesamiento, como el dibujo de gráficas o juegos.
+>
+>¿Cuándo usar el Tipo de dato double?
+> > Puede usarse en situaciones que no requieran el uso de dinero, por ejemplo, en la creación de aplicaciones con gráficos, por ejemplo, videojuegos, y que los mismos requieran de una mayor precisión que un tipo de dato float.
+>
+>¿Cuándo usar el Tipo de dato decimal?
+> > Debe ser utilizado en aplicaciones de alta precisión, como por ejemplo, las financieras, o aquellas donde se hagan cálculos que requieran suma precisión.
 
-| Tipo | Descripción | Rango o valor | Ejemplo |
-| ------------- | ------------- | ------------- | ------------- |
-| string | Secuencia o cadenas de caracteres. Utiliza 2 bytes (16 bits) por cada carácter. La cadena debe estar dentro de la comilla doble. | ------------- | string name = "Armando"; |
+
+**Cuadro de variable compuesto o no primitivos**
+
+| Tipo | Descripción | Ejemplo |
+| ------------- | ------------- | ------------- |
+| string | Secuencia o cadenas de caracteres. Utiliza 2 bytes (16 bits) por cada carácter. La cadena debe estar dentro de la comilla doble. | string name = "Armando"; |
 
 ### [Volver](https://github.com/shigeots/PracticeC-AndUnity/wiki)
