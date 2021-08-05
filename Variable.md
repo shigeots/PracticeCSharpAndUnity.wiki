@@ -204,10 +204,16 @@ Para utilizar la secuencia de escape las combinaciones de caracteres que consist
 | ------------- | ------------- |
 | \n | Nueva línea (new line). El cursor pasa a la primera posición de la línea siguiente. |
 | \t | Tabulación horizontal. El cursor pasa a la siguiente posición de tabulación. |
-| \b | Muestra una comilla simple. |
-| \' | Muestra una comilla simple. |
-| \" | Muestra una comilla doble. |
-| \\ | Muestra una barra invertida. |
+| \\' | Muestra una comilla simple. |
+| \\" | Muestra una comilla doble. |
+| \\\ | Muestra una barra invertida. |
+
+```C#
+// La cadena es: 
+// Hola mundo!!!
+// Mi nombre es "Francisco"
+string textString = "Hola mundo!!! \n Mi nombre es \"Francisco\"";
+```
 
 ## Variable tipo var
 
