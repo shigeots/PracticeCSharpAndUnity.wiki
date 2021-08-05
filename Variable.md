@@ -19,14 +19,14 @@ int number;
 ```C#
 int 2number;   //Incorrecto
 string 2PlayerName;   //Incorrecto
-int number2   //Correcto
+int number2;   //Correcto
 string playerName2;   //Correcto
 ```
 * El nombre de una variable no puede tener espacios.
 ```C#
 int number 2;   //Incorrecto
 string player name;   //Incorrecto
-int number2   //Correcto
+int number2;   //Correcto
 string playerName;   //Correcto
 ```
 * El nombre de la variable no puede estar formado por operadores como +, -, !, etc.
