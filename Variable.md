@@ -38,13 +38,20 @@ string playerName!;   //Incorrecto
 * No puede haber dos variables que se llamen igual, aunque sean de distintos tipos, en el mismo ámbito.
 ```C#
 //Incorrecto
-int number;
-string number;
+int variable;
+string variable;
+
 //Correcto
-int number1;
-string number2;
+int variable1;
+string variable2;
 ```
-* No pueden tener el nombre de palabras reservadas, en eclipse estas palabras se colorean.
+* No pueden tener el nombre de palabras reservadas.
+```C#
+int if;   //Incorrecto
+string for;   //Incorrecto
+int int;   //Incorrecto
+string string;   //Incorrecto
+```
 * C# es “case sensitive”, es decir, que diferencia entre mayúsculas y minúsculas. A es distinto que a.
 
 ### [Volver](https://github.com/shigeots/PracticeC-AndUnity/wiki)
