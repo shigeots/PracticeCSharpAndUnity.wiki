@@ -70,8 +70,13 @@ string Name;
 ```
 
 ## Tipos de variable
+### Variable primitiva o nativa
 
-### Cuadro de variable primitivas o nativos
+Los tipos de datos primitivos son aquellos que almacenan directamente el valor.
+
+Las variables primitivas no cuenta con métodos, no son objetos, no necesitan una invocación para ser creados.
+
+#### Cuadro de variable primitivas o nativos
 
 | Tipo | Descripción | Rango o valor | Ejemplo |
 | ------------- | ------------- | ------------- | ------------- |
@@ -100,8 +105,11 @@ string Name;
 >¿Cuándo usar el Tipo de dato decimal?
 > > Debe ser utilizado en aplicaciones de alta precisión, como por ejemplo, las financieras, o aquellas donde se hagan cálculos que requieran suma precisión.
 
+### Variable compuesto o complejas
 
-### Cuadro de variable compuesto o no primitivas
+Las variables compuesto cuenta con métodos, necesitan una invocación para ser creados.
+
+#### Cuadro de variable compuesto o complejas
 
 | Tipo | Descripción | Ejemplo |
 | ------------- | ------------- | ------------- |
@@ -163,9 +171,9 @@ string textString = String.Format("El precio de la {0} es {1} dolares.",
 ```
 
 ### Interpolación
-La interpolación fue añadida en la versión C# 6, es una de las opciones más recomendada para concatenar cadenas ya que inserta la variable en el lugar que va a ser visualizada, evitando la confusión que se crea con String.Format y produce el mismo resultado. Otra ventaja de interpolación dentro de las llaves se puede realizar algunas operaciones como sumar numeros.
+La interpolación fue añadida en la versión C# 6, es una de las opciones más recomendada para concatenar cadenas ya que inserta la variable en el lugar que va a ser visualizada, evitando la confusión que se crea con String.Format y produce el mismo resultado. Otra ventaja de interpolación dentro de las llaves se puede realizar algunas operaciones como sumar números.
 
-La sintaxis es más legible y fácil de crear, inicia con un signo de $ seguido de comillas, dentro de las comillas va el contenido incluyendo las {} dentro de las llaves va la variable.
+La sintaxis es más legible y fácil de crear, inicia con un modificador el signo de $ seguido de comillas, dentro de las comillas va el contenido incluyendo las {} dentro de las llaves va la variable.
 
 ```C#
 // La cadena es: El precio de la Nintendo Switch es 280 dolares.
