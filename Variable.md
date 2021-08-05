@@ -194,6 +194,21 @@ string textString2 = $"El precio de la {productName} es {productPrice + 60.00f} 
 > * StringBuilder.Append
 > * LINQ y Enumerable.Aggregate
 
+## Secuencias de escape
+Las secuencias de escape se utilizan en los lenguajes de programación C y C ++ , y también en muchos más idiomas (con algunas variaciones) como Java y C # . Una secuencia de escape es una secuencia de caracteres que no se representa a sí misma cuando se utiliza dentro de un carácter o cadena literal, sino que se traduce en otro carácter o una secuencia de caracteres que pueden ser difíciles o imposibles de representar directamente.
+
+Para utilizar la secuencia de escape las combinaciones de caracteres que consisten en una barra diagonal inversa ( \ ) seguida de una letra o una combinación de dígitos. Para representar un carácter de nueva línea, una comilla simple u otros caracteres de una constante de caracteres.
+
+### Tabla de algunas secuencias de escape de C#
+| Secuencia | Descripción |
+| ------------- | ------------- |
+| \n | Nueva línea (new line). El cursor pasa a la primera posición de la línea siguiente. |
+| \t | Tabulación horizontal. El cursor pasa a la siguiente posición de tabulación. |
+| \b | Muestra una comilla simple. |
+| \' | Muestra una comilla simple. |
+| \" | Muestra una comilla doble. |
+| \\ | Muestra una barra invertida. |
+
 ## Variable tipo var
 
 #### [Volver](https://github.com/shigeots/PracticeC-AndUnity/wiki)
