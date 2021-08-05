@@ -11,7 +11,7 @@ Para usar los tipos de datos:
 * long
 * double
 
-Las diferentes rutinas de programación:
+Las diferentes sintaxis o rutinas de programación:
 
 * if
 * else
