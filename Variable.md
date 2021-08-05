@@ -71,7 +71,7 @@ string Name;
 
 ## Tipos de variable
 
-### Cuadro de variable primitivas
+### Cuadro de variable primitivas o nativos
 
 | Tipo | Descripción | Rango o valor | Ejemplo |
 | ------------- | ------------- | ------------- | ------------- |
@@ -119,6 +119,13 @@ bool isTrue;     //por defecto asigna false
 
 ## Variable nullable
 
-En C# se puede
+Las variables primitivas no se le puede asignar el valor null. Pero a partir de C# 8.0 posterior permite crear variables nullable. Para crear una variable null debe agregar el símbolo "?" después del tipo de variable.
+
+```C#
+int? number1 = null;
+float? number2 = null;
+char? character = null;
+bool? isTrue = null;
+```
 
 #### [Volver](https://github.com/shigeots/PracticeC-AndUnity/wiki)
