@@ -31,9 +31,14 @@ string playerName;   //Correcto
 ```
 * El nombre de la variable no puede estar formado por operadores como +, -, !, etc.
 ```C#
-int number1+number2;   //Incorrecto
-string player-name;   //Incorrecto
-string playerName!;   //Incorrecto
+//Incorrecto
+int number1+number2;
+string player-name;
+string playerName!;
+
+//Correcto
+string player_name;
+int _number;
 ```
 * No puede haber dos variables que se llamen igual, aunque sean de distintos tipos, en el mismo ámbito.
 ```C#
