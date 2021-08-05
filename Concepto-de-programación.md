@@ -20,7 +20,7 @@ money = 10.50;
 ## Inicialización
 La inicialización es asignar el valor de una variable al momento de crearlo(Declararlo).
 ```c#
-int number = 52;   //Esta creando una variable de tipo int con el nombre number e inicializando con el valor **52**.
+int number = 52;   //Esta creando una variable de tipo int con el nombre number e inicializando con el valor 52.
 string playerName = "Armando Carpa";
 float money = 10.50;
 ```
