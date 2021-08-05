@@ -13,4 +13,19 @@ Por ejemplo:
 int number;
 ```
 
+## Reglas para el nombre de una variable
+
+* Los nombres de las variables no pueden comenzar por números, pero si puede formar parte del nombre.
+```C#
+int 2number;   //Incorrecto
+string 2PlayerName;   //Incorrecto
+int number2   //Correcto
+string playerName2;   //Correcto
+```
+* El nombre de una variable no puede tener espacios.
+* El nombre de la variable no puede estar formado por operadores como +, -, !, etc.
+* No puede haber dos variables que se llamen igual, aunque sean de distintos tipos, en el mismo ámbito (ya explicaremos esto mas tarde).
+* No pueden tener el nombre de palabras reservadas, en eclipse estas palabras se colorean.
+* C# es “case sensitive”, es decir, que diferencia entre mayúsculas y minúsculas. A es distinto que a.
+
 ### [Volver](https://github.com/shigeots/PracticeC-AndUnity/wiki)
