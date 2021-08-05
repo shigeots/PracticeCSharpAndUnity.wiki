@@ -119,7 +119,7 @@ bool isTrue;     //por defecto asigna false
 
 ## Variable nullable
 
-Las variables primitivas no se le puede asignar el valor null. Pero a partir de C# 8.0 posterior permite crear variables nullable. Para crear una variable null debe agregar el símbolo "?" después del tipo de variable.
+Las variables primitivas no se le puede asignar el valor null. Pero a partir de C# 8.0 y posterior permite crear variables nullable. Para crear una variable null debe agregar el símbolo "?" después del tipo de variable.
 
 ```C#
 int? number1 = null;
@@ -127,5 +127,25 @@ float? number2 = null;
 char? character = null;
 bool? isTrue = null;
 ```
+## Concatenar strings
+
+La concatenación es el proceso de agregar una cadena al final de otra cadena.
+
+### Operador "+"
+
+El operador + es la manera mas sencillo de concatenar cadenas y generar un código intuitivo. Aunque use varios operadores + en una instrucción, el contenido de la cadena se copiará solo una vez. Este operador lo podemos combinar con texto plano, strings, y otros tipos de variables convirtiéndolo en string.
+
+```C#
+// La cadena es: Armando Carpa Grande
+string studentName = "Armando" + " " + "Carpa" + " " + "Grande";
+
+
+// La cadena es: Gato volador
+string firstWord = "Gato";
+string secondWord = "volador";
+string finalWord = firstWord + " " + secondWord;
+```
+
+## Variable tipo var
 
 #### [Volver](https://github.com/shigeots/PracticeC-AndUnity/wiki)
