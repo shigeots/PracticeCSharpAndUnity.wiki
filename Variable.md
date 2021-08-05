@@ -17,17 +17,17 @@ int number;
 
 * Los nombres de las variables no pueden comenzar por números, pero si puede formar parte del nombre.
 ```C#
-int 2number;   //Incorrecto
-string 2PlayerName;   //Incorrecto
-int number2;   //Correcto
-string playerName2;   //Correcto
+int 2number;           //Incorrecto
+string 2PlayerName;    //Incorrecto
+int number2;           //Correcto
+string playerName2;    //Correcto
 ```
 * El nombre de una variable no puede tener espacios.
 ```C#
-int number 2;   //Incorrecto
-string player name;   //Incorrecto
-int number2;   //Correcto
-string playerName;   //Correcto
+int number 2;          //Incorrecto
+string player name;    //Incorrecto
+int number2;           //Correcto
+string playerName;     //Correcto
 ```
 * El nombre de la variable no puede estar formado por operadores como +, -, !, etc.
 ```C#
@@ -71,7 +71,7 @@ string Name;
 
 ## Tipos de variable
 
-### Cuadro de variable primitivos
+### Cuadro de variable primitivas
 
 | Tipo | Descripción | Rango o valor | Ejemplo |
 | ------------- | ------------- | ------------- | ------------- |
@@ -101,10 +101,24 @@ string Name;
 > > Debe ser utilizado en aplicaciones de alta precisión, como por ejemplo, las financieras, o aquellas donde se hagan cálculos que requieran suma precisión.
 
 
-### Cuadro de variable compuesto o no primitivos
+### Cuadro de variable compuesto o no primitivas
 
 | Tipo | Descripción | Ejemplo |
 | ------------- | ------------- | ------------- |
 | string | Secuencia o cadenas de caracteres. Utiliza 2 bytes (16 bits) por cada carácter. La cadena debe estar dentro de la comilla doble. | string name = "Armando"; |
+
+## Variable valor por defecto
+Las variables primitivas al declarar la variable sin asignarle el valor automáticamente por defecto tiene un valor.
+
+```C#
+int number1;     //por defecto asigna 0
+float number2;   //por defecto asigna 0
+char character;   //por defecto asigna ''
+bool isTrue;     //por defecto asigna false
+```
+
+## Variable nullable
+
+En C# se puede
 
 #### [Volver](https://github.com/shigeots/PracticeC-AndUnity/wiki)
