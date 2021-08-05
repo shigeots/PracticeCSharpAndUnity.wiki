@@ -173,7 +173,7 @@ string textString = String.Format("El precio de la {0} es {1} dolares.",
 ### Interpolación
 La interpolación fue añadida en la versión C# 6, es una de las opciones más recomendada para concatenar cadenas ya que inserta la variable en el lugar que va a ser visualizada, evitando la confusión que se crea con String.Format y produce el mismo resultado. Otra ventaja de interpolación dentro de las llaves se puede realizar algunas operaciones como sumar números.
 
-La sintaxis es más legible y fácil de crear, inicia con un modificador el signo de $ seguido de comillas, dentro de las comillas va el contenido incluyendo las {} dentro de las llaves va la variable.
+La sintaxis es más legible y fácil de crear, inicia con un modificador el carácter de $ seguido de comillas, dentro de las comillas va el contenido incluyendo las {} dentro de las llaves va la variable.
 
 ```C#
 // La cadena es: El precio de la Nintendo Switch es 280 dolares.
@@ -213,6 +213,19 @@ Para utilizar la secuencia de escape las combinaciones de caracteres que consist
 // Hola mundo!!!
 // Mi nombre es "Francisco"
 string textString = "Hola mundo!!! \n Mi nombre es \"Francisco\"";
+```
+
+### Literal de cadena textual (Verbatim literal)
+Para poder imprimir o leer string de forma literal se debe utilizar el modificador el carácter de @ al inicio de la cadena. Esto permite ignorar las secuencias de espacio y también permite crear string de múltiples líneas.
+```C#
+//Se va imprimir lo siguiente:
+//C:    emp
+//uevo_archivo.txt
+string filePath = "C:\temp\nuevo_archivo.txt";
+
+
+//Para poder imprimir correctamente una ruta de archivo convirtiéndolo en literal
+string filePath = @"C:\temp\nuevo_archivo.txt";
 ```
 
 ## Variable tipo var
