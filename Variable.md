@@ -71,7 +71,7 @@ string Name;
 
 ## Tipos de variable
 
-**Cuadro de variable primitivos**
+###Cuadro de variable primitivos
 
 | Tipo | Descripción | Rango o valor | Ejemplo |
 | ------------- | ------------- | ------------- | ------------- |
@@ -101,10 +101,10 @@ string Name;
 > > Debe ser utilizado en aplicaciones de alta precisión, como por ejemplo, las financieras, o aquellas donde se hagan cálculos que requieran suma precisión.
 
 
-**Cuadro de variable compuesto o no primitivos**
+###Cuadro de variable compuesto o no primitivos
 
 | Tipo | Descripción | Ejemplo |
 | ------------- | ------------- | ------------- |
 | string | Secuencia o cadenas de caracteres. Utiliza 2 bytes (16 bits) por cada carácter. La cadena debe estar dentro de la comilla doble. | string name = "Armando"; |
 
-### [Volver](https://github.com/shigeots/PracticeC-AndUnity/wiki)
+#### [Volver](https://github.com/shigeots/PracticeC-AndUnity/wiki)
