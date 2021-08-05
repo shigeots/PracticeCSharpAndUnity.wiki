@@ -23,7 +23,18 @@ int number2   //Correcto
 string playerName2;   //Correcto
 ```
 * El nombre de una variable no puede tener espacios.
+```C#
+int number 2;   //Incorrecto
+string player name;   //Incorrecto
+int number2   //Correcto
+string playerName;   //Correcto
+```
 * El nombre de la variable no puede estar formado por operadores como +, -, !, etc.
+```C#
+int number1+number2;   //Incorrecto
+string player-name;   //Incorrecto
+string playerName!;   //Incorrecto
+```
 * No puede haber dos variables que se llamen igual, aunque sean de distintos tipos, en el mismo ámbito (ya explicaremos esto mas tarde).
 * No pueden tener el nombre de palabras reservadas, en eclipse estas palabras se colorean.
 * C# es “case sensitive”, es decir, que diferencia entre mayúsculas y minúsculas. A es distinto que a.
