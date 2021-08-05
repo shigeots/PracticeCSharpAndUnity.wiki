@@ -71,7 +71,7 @@ string Name;
 
 ## Tipos de variable
 
-###Cuadro de variable primitivos
+### Cuadro de variable primitivos
 
 | Tipo | Descripción | Rango o valor | Ejemplo |
 | ------------- | ------------- | ------------- | ------------- |
@@ -101,7 +101,7 @@ string Name;
 > > Debe ser utilizado en aplicaciones de alta precisión, como por ejemplo, las financieras, o aquellas donde se hagan cálculos que requieran suma precisión.
 
 
-###Cuadro de variable compuesto o no primitivos
+### Cuadro de variable compuesto o no primitivos
 
 | Tipo | Descripción | Ejemplo |
 | ------------- | ------------- | ------------- |
