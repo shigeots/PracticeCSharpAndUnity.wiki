@@ -35,7 +35,15 @@ int number1+number2;   //Incorrecto
 string player-name;   //Incorrecto
 string playerName!;   //Incorrecto
 ```
-* No puede haber dos variables que se llamen igual, aunque sean de distintos tipos, en el mismo ámbito (ya explicaremos esto mas tarde).
+* No puede haber dos variables que se llamen igual, aunque sean de distintos tipos, en el mismo ámbito.
+```C#
+//Incorrecto
+int number;
+string number;
+//Correcto
+int number1;
+string number2;
+```
 * No pueden tener el nombre de palabras reservadas, en eclipse estas palabras se colorean.
 * C# es “case sensitive”, es decir, que diferencia entre mayúsculas y minúsculas. A es distinto que a.
 
