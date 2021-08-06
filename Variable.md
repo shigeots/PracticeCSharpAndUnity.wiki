@@ -235,11 +235,11 @@ La variable var es una variable local significa que solo puede existir dentro de
 
 ```C#
 public void ShowText()
-        {
-            var text;
-            text = "Hola mundo";
-            Debug.Log(text);
-        }
+{
+     var text;
+     text = "Hola mundo";
+     Debug.Log(text);
+}
 ```
 
 #### [Volver](https://github.com/shigeots/PracticeC-AndUnity/wiki)
