@@ -242,4 +242,29 @@ public void ShowText()
 }
 ```
 
+Al variable var también se le puede asignar una clase.
+```C#
+//Código de la clase Pokemon
+public class Pokemon
+{
+    public string name;
+    public int level;
+
+    public Pokemon(string name, int level)
+    {
+        this.name = name;
+        this.level = level;
+    }
+}
+```
+
+```C#
+//Código donde se utiliza la variable var para asignar una clase
+public void ShowPokemonName()
+{
+    var pokemon = new Pokemon("Pikachu", 15);
+    Debug.Log(pokemon.name);
+}
+```
+
 #### [Volver](https://github.com/shigeots/PracticeC-AndUnity/wiki)
