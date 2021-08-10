@@ -25,4 +25,18 @@ string playerName = "Armando Carpa";
 float money = 10.50;
 ```
 
+# Instanciar
+Crear un objeto a partir de un una clase.
+```c#
+Person person1 = new Person();   //Esta instanciando un objeto con el nombre person1 de la clase Person.
+
+Pet dog = new Pet("Hachi", "Male"); //Esta instanciando un objeto con el nombre dog de la clase Pet.
+```
+
+
+Una clase es un molde para definir algo
+
+namespace
+es un paquete un agrupamiento de las clases
+
 #### [Volver](https://github.com/shigeots/PracticeC-AndUnity/wiki)
