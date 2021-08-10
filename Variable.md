@@ -58,7 +58,7 @@ string for;
 int int;
 string string;
 ```
-> Las palabras reservadas son palabras especiales de un leguaje de programación especifico la cual se utiliza para cierta finalidad y el programador no lo puede utilizar para el nombre de una variable y clase. [Palabras reservadas](https://github.com/shigeots/PracticeC-AndUnity/wiki/Palabras-reservadas)
+> Las palabras reservadas son palabras especiales de un leguaje de programación especifico la cual se utiliza para cierta finalidad y el programador no lo puede utilizar para el nombre de una variable y clase. [Palabras reservadas](https://github.com/shigeots/PracticeCSharpAndUnity/wiki/Palabras-reservadas)
 
 * C# es “case sensitive”, es decir, que diferencia entre mayúsculas y minúsculas. A es distinto que a.
 ```C#
