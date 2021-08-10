@@ -39,4 +39,4 @@ Una clase es un molde para definir algo
 namespace
 es un paquete un agrupamiento de las clases
 
-#### [Volver](https://github.com/shigeots/PracticeC-AndUnity/wiki)
+#### [Volver](https://github.com/shigeots/PracticeCSharpAndUnity/wiki)
