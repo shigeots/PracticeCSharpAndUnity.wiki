@@ -267,4 +267,4 @@ public void ShowPokemonName()
 }
 ```
 
-#### [Volver](https://github.com/shigeots/PracticeC-AndUnity/wiki)
+#### [Volver](https://github.com/shigeots/PracticeCSharpAndUnity/wiki)
