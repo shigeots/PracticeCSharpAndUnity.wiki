@@ -25,7 +25,7 @@ string playerName = "Armando Carpa";
 float money = 10.50;
 ```
 
-# Instanciar
+## Instanciar
 Crear un objeto a partir de un una clase.
 ```c#
 Person person1 = new Person();   //Esta instanciando un objeto con el nombre person1 de la clase Person.
