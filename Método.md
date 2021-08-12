@@ -14,7 +14,7 @@ modificadorDeAcceso tipoDeRetorno NombreDelMetodo(parámetro)
 
 * **tipoDeRetorno**: Es el tipo de dato que regresaremos una vez que se lleven a cabo las operaciones dentro del método, puede ser por ejemplo, un tipo de dato cadena (string), entero (int), una clase ó cualquier otro tipo de dato que tengamos a nuestra disposición. Si en dado caso, deseamos que el método no retorne información, podremos utilizar la palabra void.
 
-* **NombreDelMetodo**: Este es el nombre con el que invocaremos el método desde otras partes de nuestro programa, se recomienda que tenga un nombre significativo, que denote una acción, es decir, que sea un verbo. Un ejemplo podría ser “DibujarCuadrado”, ó “CalcularArea”. Para el nombramiento de los métodos, sigue las mismas reglas de [nombre de variables](https://github.com/shigeots/PracticeCSharpAndUnity/wiki/Variable).
+* **NombreDelMetodo**: Este es el nombre con el que invocaremos el método desde otras partes de nuestro programa, se recomienda que tenga un nombre significativo, que denote una acción, es decir, que sea un verbo. Un ejemplo podría ser “DibujarCuadrado”, ó “CalcularArea”. Para el nombramiento de los métodos, sigue las mismas [reglas para el nombre de una variable](https://github.com/shigeots/PracticeCSharpAndUnity/wiki/Variable).
 
 * **parámetro**: Son datos de entrada. Estos representan datos que podemos pasar a nuestro método, con el fin de que los enunciados dentro de él, puedan trabajar con dicho datos. Se tienen que escribir dentro de un par de paréntesis, y la sintaxis para declarar estos parámetros, es: “tipoDeDato” + “nombreParametro”. En dado caso de que deseemos declarar más de un parámetro, tendremos que separarlos con una coma (,). Si el método no requiere parámetro los paréntesis vacíos.
 
@@ -41,9 +41,26 @@ public void PrintSomething(string something)
 Son dos tipos de métodos en C#: Procedimiento y Función
 
 ### Procedimiento
-Los procedimientos que ejecutan un código a petición sin devolver ningún resultado.
+El procedimiento es un método que no devuelve.
+
+Sintaxis
+```c#
+public void PrintFullName(string firstName, stirng lastName)
+{
+   Debug.Log(firstName + " " + lastName);
+}
+```
 
 ### Función
-Las funciones que ejecutan un código y devuelven el resultado al código que las llamó.
+La funcion es un método que devuelve algo como variable o clase. Para devolver se utiliza la palabra reservada **return**.
+
+Sintaxis
+```c#
+public void SumTwoNumbers(int number1, int number2)
+{
+   int result = number1 + number2;
+   return result;
+}
+```
 
 #### [Volver](https://github.com/shigeots/PracticeCSharpAndUnity/wiki)
