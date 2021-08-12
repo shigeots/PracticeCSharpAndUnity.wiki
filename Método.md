@@ -77,17 +77,19 @@ public class Script : MonoBehaviour
     private void Start()
     {
         //Invocando el método PrintSomething
-        PrintSomething();
+        PrintFullName();
 
         //Invocando el método SumTwoNumbers
         int number = SumTwoNumbers(5, 12);
     }
 
+    //Método 1
     public void PrintFullName(string firstName, stirng lastName)
     {
         Debug.Log(firstName + " " + lastName);
     }
 
+    //Método 2
     public string SumTwoNumbers(int number1, int number2)
     {
         int result = number1 + number2;
