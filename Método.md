@@ -20,7 +20,7 @@ modificadorDeAcceso tipoDeRetorno NombreDelMetodo(parámetro)
 
 * **algoritmo**: Son bloque de códigos que se ejecutaran operaciones o lógica cuando el método sea invocado. Se tienen que escribir dentro de las llaves del método ({}).
 
-> **Nota**: entre el modificadorDeAcceso y tipoDeRetorno puede agregar modificadores opcionales por ejemplo: abstract, virtual, override o sealed.
+> **Nota**: entre el modificadorDeAcceso y tipoDeRetorno puede agregar modificadores opcionales por ejemplo: static, abstract, virtual, override o sealed.
 
 Sintaxis
 ```c#
@@ -61,6 +61,38 @@ public string SumTwoNumbers(int number1, int number2)
    int result = number1 + number2;
    return result;
 }
+```
+
+## Como invocar el método
+Para poder invocar o llamar el método.
+
+Sintaxis
+```c#
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class Script : MonoBehaviour
+{
+    private void Start()
+    {
+        //Invocando el método PrintSomething
+        PrintSomething();
+
+        //Invocando el método SumTwoNumbers
+        int number = SumTwoNumbers(5, 12);
+    }
+
+    public void PrintFullName(string firstName, stirng lastName)
+    {
+        Debug.Log(firstName + " " + lastName);
+    }
+
+    public string SumTwoNumbers(int number1, int number2)
+    {
+        int result = number1 + number2;
+        return result;
+    }
 ```
 
 #### [Volver](https://github.com/shigeots/PracticeCSharpAndUnity/wiki)
