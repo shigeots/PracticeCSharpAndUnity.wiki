@@ -56,15 +56,15 @@ La funcion es un método que devuelve algo como variable o clase. Para devolver 
 
 Sintaxis
 ```c#
-public string SumTwoNumbers(int number1, int number2)
+public string AddTwoNumbers(int number1, int number2)
 {
    int result = number1 + number2;
    return result;
 }
 ```
 
-## Como invocar el método
-Para poder invocar o llamar el método.
+## Como invocar el método del propio script
+Para poder invocar o llamar el método del propio script solo se debe escribir el nombre del método y el paréntesis. En caso del que el método requiera parámetro dentro del paréntesis introducir los datos con sus tipos correspondientes.
 
 Sintaxis
 ```c#
@@ -80,7 +80,7 @@ public class Script : MonoBehaviour
         PrintFullName();
 
         //Invocando el método SumTwoNumbers
-        int number = SumTwoNumbers(5, 12);
+        int number = AddTwoNumbers(5, 12);
     }
 
     //Método 1
@@ -90,7 +90,7 @@ public class Script : MonoBehaviour
     }
 
     //Método 2
-    public string SumTwoNumbers(int number1, int number2)
+    public string AddTwoNumbers(int number1, int number2)
     {
         int result = number1 + number2;
         return result;
