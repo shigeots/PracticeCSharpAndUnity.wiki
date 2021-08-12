@@ -56,7 +56,7 @@ La funcion es un método que devuelve algo como variable o clase. Para devolver 
 
 Sintaxis
 ```c#
-public void SumTwoNumbers(int number1, int number2)
+public string SumTwoNumbers(int number1, int number2)
 {
    int result = number1 + number2;
    return result;
