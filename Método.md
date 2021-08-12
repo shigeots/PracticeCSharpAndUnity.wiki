@@ -1,8 +1,28 @@
 # Método
 Un método es un bloque de código que contiene una serie de instrucciones.
 
-La estructura de un método inicia primero con un modificador de acceso(Ej: public o private), de segundo el tipo de valor que va retornar o void, después el nombre del método, luego el parámetro y finalmente el bloque de código que va ejecutar el método (algoritmo la lógica del método).
+## La firma o estructura de un método
 
+```
+modificadorDeAcceso tipoDeRetorno NombreDelMetodo(parámetro)
+{
+   algoritmo (bloque de código)
+}
+
+```
+* **modificadorDeAcceso**: Modificador de acceso es opcional, como, por ejemplo, public o private. De manera predeterminada, es private.
+
+* **tipoDeRetorno**: Es el tipo de dato que regresaremos una vez que se lleven a cabo las operaciones dentro del método, puede ser por ejemplo, un tipo de dato cadena (string), entero (int), una clase ó cualquier otro tipo de dato que tengamos a nuestra disposición. Si en dado caso, deseamos que el método no retorne información, podremos utilizar la palabra void.
+
+* **NombreDelMetodo**: Este es el nombre con el que invocaremos el método desde otras partes de nuestro programa, se recomienda que tenga un nombre significativo, que denote una acción, es decir, que sea un verbo. Un ejemplo podría ser “DibujarCuadrado”, ó “CalcularArea”. Para el nombramiento de los métodos, sigue las mismas reglas que el [nombramiento de variables]().
+
+* **parámetro**: Son datos de entrada. Estos representan datos que podemos pasar a nuestro método, con el fin de que los enunciados dentro de él, puedan trabajar con dicho datos. Se tienen que escribir dentro de un par de paréntesis, y la sintaxis para declarar estos parámetros, es: “tipoDeDato” + “nombreParametro”. En dado caso de que deseemos declarar más de un parámetro, tendremos que separarlos con una coma (,). Si el método no requiere parámetro los paréntesis vacíos.
+
+* **algoritmo**: Son bloque de códigos que se ejecutaran operaciones o lógica cuando el método sea invocado. Se tienen que escribir dentro de las llaves del método ({}).
+
+> **Nota**: entre el modificadorDeAcceso y tipoDeRetorno puede agregar modificadores opcionales por ejemplo: abstract, virtual, override o sealed.
+
+Sintaxis
 ```c#
 //Método sin parámetro
 public void PrintHello()
@@ -16,5 +36,14 @@ public void PrintSomething(string something)
    Debug.Log(something);
 }
 ```
+
+## Tipo de métodos
+Son dos tipos de métodos en C#: Procedimiento y Función
+
+### Procedimiento
+Los procedimientos que ejecutan un código a petición sin devolver ningún resultado.
+
+### Función
+Las funciones que ejecutan un código y devuelven el resultado al código que las llamó.
 
 #### [Volver](https://github.com/shigeots/PracticeCSharpAndUnity/wiki)
