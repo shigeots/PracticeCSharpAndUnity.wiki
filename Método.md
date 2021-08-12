@@ -76,10 +76,10 @@ public class Script : MonoBehaviour
 {
     private void Start()
     {
-        //Invocando el método PrintSomething
+        //Invocando el método PrintFullName
         PrintFullName();
 
-        //Invocando el método SumTwoNumbers
+        //Invocando el método AddTwoNumbers
         int number = AddTwoNumbers(5, 12);
     }
 
