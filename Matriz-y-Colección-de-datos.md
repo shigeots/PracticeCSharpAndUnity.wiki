@@ -18,7 +18,7 @@ tipoDeDato[] nombreDeMatriz = new tipoDeDato[cantidadDeElementos];
 * **nombreDeMatriz**: El nombre de matriz.
 * **cantidadDeElementos**: Cantidad de elementos que va almacenar el matriz.
 
-Sintaxiz
+Sintaxis
 ```C#
    // Declaración de una matriz(array) de tipo int sin especificar el tamaño de array.
    int[] array;
