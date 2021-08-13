@@ -8,7 +8,14 @@ Las colecciones proporcionan una manera más flexible de trabajar con grupos de 
 Una colección es una clase, por lo que debe declarar una instancia de la clase para poder agregar elementos a dicha colección.
 
 ## Matriz (Array)
-La clase Array no se encuentra en el espacio de nombres System.Collections, pero puede considerarse como una colección. Matriz son una estructura que almacena una o más datos del mismo tipo. Puede declarar una matriz mediante la especificación del tipo de sus elementos. Si quiere que la matriz almacene elementos de cualquier tipo, puede especificar object como su tipo. Cada uno de estos elementos almacenados se identifica mediante un número al cual se llama índice. Así, para acceder al primer elemento del array habría que usar el índice cero, para el segundo el índice uno, para el tercero el índice dos, y así sucesivamente.
+Matriz son una estructura que almacena una o más datos del mismo tipo. Puede declarar una matriz mediante la especificación del tipo de sus elementos. Si quiere que la matriz almacene elementos de cualquier tipo, puede especificar object como su tipo. Cada uno de estos elementos almacenados se identifica mediante un número al cual se llama índice. Así, para acceder al primer elemento del array habría que usar el índice cero, para el segundo el índice uno, para el tercero el índice dos, y así sucesivamente. La clase Array no se encuentra en el espacio de nombres System.Collections, pero puede considerarse como una colección.
 
+Estructura
+```
+tipoDeDato[] nombreDeMatriz = new tipoDeDato[cantidadDeElementos];
+```
+* **tipoDeDato**: El tipo de dato que desea almacenar en el matriz. Ejemplo int, string, float, una clase, etc.
+* **nombreDeMatriz**: El nombre de matriz.
+* **cantidadDeElementos**: Cantidad de elementos que va almacenar el matriz.
 
 #### [Volver](https://github.com/shigeots/PracticeCSharpAndUnity/wiki)
