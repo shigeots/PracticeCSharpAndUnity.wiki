@@ -2,5 +2,5 @@
 Practica para fundamentos básicos de C# y Unity
 * [Concepto de programación](https://github.com/shigeots/PracticeCSharpAndUnity/wiki/Concepto-de-programaci%C3%B3n)
 * [Variable](https://github.com/shigeots/PracticeCSharpAndUnity/wiki/Variable)
-* [Colección de datos](https://github.com/shigeots/PracticeCSharpAndUnity/wiki/Colecci%C3%B3n-de-datos)
+* [Matriz y Colección de datos](https://github.com/shigeots/PracticeCSharpAndUnity/wiki/Colecci%C3%B3n-de-datos)
 * [Método](https://github.com/shigeots/PracticeCSharpAndUnity/wiki/M%C3%A9todo)
