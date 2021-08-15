@@ -83,11 +83,8 @@ Sintaxis de **for**
 ```C#
     int[] numbers = new int[5] { 1, 3, 5, 7, 9 };
   
-    //recorrerá la colección mientras que cumpla con la condición
-    //condición: mientras la variable i sea menor a cantidad de elemento del matriz numbers 
     for(int i = 0; i < numbers.Length; i++)
     {
-        //imprimir en la consola el valor del dato del posición del elemento especifico del matriz numbers
         Debug.Log(numbers[i].ToString());
     }
 ```
@@ -96,10 +93,8 @@ Sintaxis de **foreach**
 ```C#
     int[] numbers = new int[5] { 1, 3, 5, 7, 9 };
   
-    //recorrerá cada elemento del matriz
     foreach(var number in numbers)
     {
-        //imprimir en la consola el valor del dato tipo var number
         Debug.Log(number.ToString());
     }
 ```
