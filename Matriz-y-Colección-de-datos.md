@@ -69,7 +69,9 @@ La propiedad Length de una matriz de C # se puede utilizar para obtener el núme
 Sintaxis
 ```C#
     int[] numbers = new int[5] { 1, 3, 5, 7, 9 };
-    int numberOfElements = numbers.Length; //asigna al variable numberOfElements el valor de la cantidad de elementos de la matriz numbers
+
+    //asigna al variable numberOfElements el valor de la cantidad de elementos de la matriz numbers
+    int numberOfElements = numbers.Length;
 ```
 
 ### Recorrer todos los elementos
