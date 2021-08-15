@@ -26,19 +26,19 @@ Podemos agregar información a un matriz (array) de varias formas, esto dependie
 
 Sintaxis
 ```C#
-   // Declaración de una matriz(array) de tipo int
-   //después asignando el tamaño de matriz y contenido.
-   int[] array1;
-   array1 = new int[5] { 1, 3, 5, 7, 9 }
+    // Declaración de una matriz(array) de tipo int
+    //después asignando el tamaño de matriz y contenido.
+    int[] array1;
+    array1 = new int[5] { 1, 3, 5, 7, 9 }
 
-   // Inicializando una matriz(array) de tipo int especificando el tamaño de array y su contenido.
-   int[] array2 = new int[5] { 1, 3, 5, 7, 9 };
+    // Inicializando una matriz(array) de tipo int especificando el tamaño de array y su contenido.
+    int[] array2 = new int[5] { 1, 3, 5, 7, 9 };
 
-   // Inicializando de una matriz(array) de tipo int con su contenido pero sin especificar el tamaño.
-   int[] array3 = new int[] { 1, 3, 5, 7, 9 };
+    // Inicializando de una matriz(array) de tipo int con su contenido pero sin especificar el tamaño.
+    int[] array3 = new int[] { 1, 3, 5, 7, 9 };
 
-   // Sintaxis alternativo.
-   int[] array4 = { 1, 2, 3, 4, 5, 6 };
+    // Sintaxis alternativo.
+    int[] array4 = { 1, 2, 3, 4, 5, 6 };
 ```
 
 ### Acceso al elemento de una matriz
@@ -46,10 +46,10 @@ Se puede acceder el elemento especifico de una matriz a través de la posición 
 
 Sintaxis
 ```C#
-   int[] numbers = new int[5] { 1, 3, 5, 7, 9 };
+    int[] numbers = new int[5] { 1, 3, 5, 7, 9 };
    
-   int number1 = array[0]; //almacenamos en la variable number1 valor del elemento de posición 0, valor 1
-   int number2 = array[3]; //almacenamos en la variable number2 valor del elemento de posición 3, valor 7
+    int number1 = array[0]; //almacenamos en la variable number1 valor del elemento de posición 0, valor 1
+    int number2 = array[3]; //almacenamos en la variable number2 valor del elemento de posición 3, valor 7
 ```
 
 ### Reasignar el valor del elemento de una matriz
@@ -57,10 +57,10 @@ Se puede cambiar el valor de un dato del elemento especifico de una matriz igual
 
 Sintaxis
 ```C#
-   int[] numbers = new int[5] { 1, 3, 5, 7, 9 };
+    int[] numbers = new int[5] { 1, 3, 5, 7, 9 };
    
-   array[0] = 10; //el elemento de la posición 0 se cambio de valor 1 a 10
-   array[3] = 20; //el elemento de la posición 3 se cambio de valor 7 a 20
+    array[0] = 10; //el elemento de la posición 0 se cambio de valor 1 a 10
+    array[3] = 20; //el elemento de la posición 3 se cambio de valor 7 a 20
 ```
 
 ### Longitud de matriz de C#
@@ -68,8 +68,8 @@ La propiedad Length de una matriz de C # se puede utilizar para obtener el núme
 
 Sintaxis
 ```C#
-   int[] numbers = new int[5] { 1, 3, 5, 7, 9 };
-   int numberOfElements = numbers.Length; //asigna al variable numberOfElements el valor de la cantidad de elementos de la matriz numbers
+    int[] numbers = new int[5] { 1, 3, 5, 7, 9 };
+    int numberOfElements = numbers.Length; //asigna al variable numberOfElements el valor de la cantidad de elementos de la matriz numbers
 ```
 
 ### Recorrer todos los elementos
@@ -83,15 +83,27 @@ Los bucles que se podrá utilizar son los siguientes:
 
 Sintaxis de **for**
 ```C#
-   int[] numbers = new int[5] { 1, 3, 5, 7, 9 };
+    int[] numbers = new int[5] { 1, 3, 5, 7, 9 };
   
-   //recorrerá la colección mientras que cumpla con la condición
-   //condición: mientras la variable i sea menor a cantidad de elemento del matriz numbers 
-   for(int i = 0; i < numbers.Length; i++)
-   {
-      //imprimir en la consola el valor del dato del posición del elemento especifico del matriz numbers
-      Debug.Log(numbers[i].ToString());
-   }
+    //recorrerá la colección mientras que cumpla con la condición
+    //condición: mientras la variable i sea menor a cantidad de elemento del matriz numbers 
+    for(int i = 0; i < numbers.Length; i++)
+    {
+        //imprimir en la consola el valor del dato del posición del elemento especifico del matriz numbers
+        Debug.Log(numbers[i].ToString());
+    }
+```
+
+Sintaxis de **foreach**
+```C#
+    int[] numbers = new int[5] { 1, 3, 5, 7, 9 };
+  
+    //recorrerá cada elemento del matriz
+    foreach(var number in numbers)
+    {
+        //imprimir en la consola el valor del dato tipo var number
+        Debug.Log(number.ToString());
+    }
 ```
 
 #### [Volver](https://github.com/shigeots/PracticeCSharpAndUnity/wiki)
