@@ -66,6 +66,7 @@ Sintaxis
 ### Longitud de matriz de C#
 La propiedad Length de una matriz de C # se puede utilizar para obtener el número de elementos de una matriz en particular.
 
+Sintaxis
 ```C#
    int[] numbers = new int[5] { 1, 3, 5, 7, 9 };
    int numberOfElements = numbers.Length; //asigna al variable numberOfElements el valor de la cantidad de elementos de la matriz numbers
@@ -79,5 +80,18 @@ Los bucles que se podrá utilizar son los siguientes:
 * foreach
 * while
 * do while
+
+Sintaxis de **for**
+```C#
+   int[] numbers = new int[5] { 1, 3, 5, 7, 9 };
+  
+   //recorrerá la colección mientras que cumpla con la condición
+   // condición: mientras la variable i sea menor a cantidad de elemento del matriz numbers 
+   for(int i = 0; i < numbers.Length; i++)
+   {
+      //imprimir en la consola el valor del dato del posición del elemento especifico del matriz numbers
+      Debug.Log(numbers[i].ToString());
+   }
+```
 
 #### [Volver](https://github.com/shigeots/PracticeCSharpAndUnity/wiki)
