@@ -126,6 +126,6 @@ Sintaxis de **do while**
     while (position < numbers.Length);
 ```
 
->Para recorredor todos los elementos de una matriz utilizando bucle se recomienda utilizar el for o foreach.
+>Para recorredor todos los elementos de una matriz sin una condición para el finalizar el bucle se recomienda utilizar el for o foreach.
 
 #### [Volver](https://github.com/shigeots/PracticeCSharpAndUnity/wiki)
