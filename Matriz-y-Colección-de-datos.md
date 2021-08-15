@@ -86,7 +86,7 @@ Sintaxis de **for**
    int[] numbers = new int[5] { 1, 3, 5, 7, 9 };
   
    //recorrerá la colección mientras que cumpla con la condición
-   // condición: mientras la variable i sea menor a cantidad de elemento del matriz numbers 
+   //condición: mientras la variable i sea menor a cantidad de elemento del matriz numbers 
    for(int i = 0; i < numbers.Length; i++)
    {
       //imprimir en la consola el valor del dato del posición del elemento especifico del matriz numbers
