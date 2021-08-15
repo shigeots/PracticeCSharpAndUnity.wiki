@@ -104,4 +104,31 @@ Sintaxis de **foreach**
     }
 ```
 
+Sintaxis de **while**
+```C#
+    int[] numbers = new int[5] { 1, 3, 5, 7, 9 };
+  
+    int position = 0;
+
+    while (position < numbers.Length)
+    {
+        Debug.Log(numbers[position]);
+        position ++;
+    }
+```
+
+Sintaxis de **do while**
+```C#
+    int[] numbers = new int[5] { 1, 3, 5, 7, 9 };
+  
+    int position = 0;
+
+    do
+    {
+        Debug.Log(numbers[position]);
+        position ++;
+    }
+    while (position < numbers.Length);
+```
+
 #### [Volver](https://github.com/shigeots/PracticeCSharpAndUnity/wiki)
