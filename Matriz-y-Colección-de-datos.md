@@ -10,6 +10,8 @@ Una colección es una clase, por lo que debe declarar una instancia de la clase 
 ## Matriz (Array)
 Matriz son una estructura que almacena una o más datos del mismo tipo. Puede declarar una matriz mediante la especificación del tipo de sus elementos. Si quiere que la matriz almacene elementos de cualquier tipo, puede especificar object como su tipo. Cada uno de estos elementos almacenados se identifica mediante un número al cual se llama índice. Así, para acceder al primer elemento del array habría que usar el índice cero, para el segundo el índice uno, para el tercero el índice dos, y así sucesivamente. La clase Array no se encuentra en el espacio de nombres System.Collections, pero puede considerarse como una colección.
 
+Una matriz puede ser indefinido el tamaño pero al especificar el tamaño esta utilizando menos recursos en la memoria. Una vez asignado el tamaño no se puede cambiarlo.
+
 ### Estructura
 ```
 tipoDeDato[] nombreDeMatriz = new tipoDeDato[cantidadDeElementos];
@@ -18,26 +20,55 @@ tipoDeDato[] nombreDeMatriz = new tipoDeDato[cantidadDeElementos];
 * **nombreDeMatriz**: El nombre de matriz.
 * **cantidadDeElementos**: Cantidad de elementos que va almacenar el matriz.
 
-Podemos agregar información a un array de varias formas, esto dependiendo de la forma declarada.
+### Declaración e inicialización de una matriz
+
+Podemos agregar información a un matriz (array) de varias formas, esto dependiendo de la forma declarada.
 
 Sintaxis
 ```C#
-   // Declaración de una matriz(array) de tipo int sin especificar el tamaño de array.
-   int[] array;
-   array = new int[5] { 1, 3, 5, 7, 9 }
+   // Declaración de una matriz(array) de tipo int
+   //después asignando el tamaño de matriz y contenido.
+   int[] array1;
+   array1 = new int[5] { 1, 3, 5, 7, 9 }
 
-   // Declaración de una matriz(array) de tipo int especificando primero el tamaño de array.
-   int[] array1 = new int[5];
-   array = { 1, 3, 5, 7, 9 };
-
-   // Declaración de una matriz(array) de tipo int especificando primero el tamaño de array y su contenido.
+   // Inicializando una matriz(array) de tipo int especificando el tamaño de array y su contenido.
    int[] array2 = new int[5] { 1, 3, 5, 7, 9 };
 
-   // Declaración de una matriz(array) de tipo int sin especificar el tamaño de array y su contenido.
+   // Inicializando de una matriz(array) de tipo int con su contenido pero sin especificar el tamaño.
    int[] array3 = new int[] { 1, 3, 5, 7, 9 };
 
    // Sintaxis alternativo.
    int[] array4 = { 1, 2, 3, 4, 5, 6 };
+```
+
+### Acceso al elemento de una matriz
+Se puede acceder el elemento especifico de una matriz a través de la posición (numero de índice).
+
+Sintaxis
+```C#
+   int[] numbers = new int[5] { 1, 3, 5, 7, 9 };
+   
+   int number1 = array[0]; //almacenamos en la variable number1 valor del elemento de posición 0, valor 1
+   int number2 = array[3]; //almacenamos en la variable number2 valor del elemento de posición 3, valor 7
+```
+
+### Reasignar el valor del elemento de una matriz
+Se puede cambiar el valor de un dato del elemento especifico de una matriz igualmente a través de la posición (numero de índice).
+
+Sintaxis
+```C#
+   int[] numbers = new int[5] { 1, 3, 5, 7, 9 };
+   
+   array[0] = 10; //el elemento de la posición 0 se cambio de valor 1 a 10
+   array[3] = 20; //el elemento de la posición 3 se cambio de valor 7 a 20
+```
+
+### Longitud de matriz de C #
+La propiedad Length de una matriz de C # se puede utilizar para obtener el número de elementos de una matriz en particular.
+
+```C#
+   int[] numbers = new int[5] { 1, 3, 5, 7, 9 };
+   int numberOfElements = numbers.Length; //asigna al variable numberOfElements el valor de la cantidad de elementos de la matriz numbers
 ```
 
 #### [Volver](https://github.com/shigeots/PracticeCSharpAndUnity/wiki)
