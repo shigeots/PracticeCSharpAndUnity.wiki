@@ -63,12 +63,21 @@ Sintaxis
    array[3] = 20; //el elemento de la posición 3 se cambio de valor 7 a 20
 ```
 
-### Longitud de matriz de C #
+### Longitud de matriz de C#
 La propiedad Length de una matriz de C # se puede utilizar para obtener el número de elementos de una matriz en particular.
 
 ```C#
    int[] numbers = new int[5] { 1, 3, 5, 7, 9 };
    int numberOfElements = numbers.Length; //asigna al variable numberOfElements el valor de la cantidad de elementos de la matriz numbers
 ```
+
+### Recorrer todos los elementos
+Se podrá recorrer todos los elementos de un matriz utilizando Loop (Bucle).
+
+Los bucles que se podrá utilizar son los siguientes:
+* for
+* foreach
+* while
+* do while
 
 #### [Volver](https://github.com/shigeots/PracticeCSharpAndUnity/wiki)
