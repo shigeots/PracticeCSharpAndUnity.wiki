@@ -73,9 +73,7 @@ Sintaxis
 ```
 
 ### Recorrer todos los elementos
-Se podrá recorrer todos los elementos de un matriz utilizando Loop (Bucle).
-
-Los bucles que se podrá utilizar son los siguientes:
+Se podrá recorrer todos los elementos de un matriz utilizando Loop (Bucle). Los bucles que se podrá utilizar son los siguientes:
 * for
 * foreach
 * while
