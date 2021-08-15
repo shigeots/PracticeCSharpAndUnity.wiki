@@ -5,4 +5,4 @@ Practica para fundamentos básicos de C# y Unity
 * [Matriz y Colección de datos](https://github.com/shigeots/PracticeCSharpAndUnity/wiki/Matriz-y-Colecci%C3%B3n-de-datos)
 * [Método](https://github.com/shigeots/PracticeCSharpAndUnity/wiki/M%C3%A9todo)
 * [Condicion](https://github.com/shigeots/PracticeCSharpAndUnity/wiki/Matriz-y-Colecci%C3%B3n-de-datos)
-* [Bucle](https://github.com/shigeots/PracticeCSharpAndUnity/wiki/Matriz-y-Colecci%C3%B3n-de-datos)
+* [Bucle](https://github.com/shigeots/PracticeCSharpAndUnity/wiki/Bucle)
