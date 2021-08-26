@@ -135,7 +135,8 @@ Sintaxis de **do while**
 * Arreglo con tres dimensiones conocido como arreglo tridimensional.
 * Arreglo con mas de tres dimensiones arreglo multidimensional.
 
-Los ejemplos que hemos visto hasta ahora, son vectores serian arreglos unidimensional.
+Los ejemplos que hemos visto previamente, son vectores que serian arreglos unidimensional.
+
 
 
 # Colección de datos
