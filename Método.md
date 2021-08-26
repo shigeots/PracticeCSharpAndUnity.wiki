@@ -64,7 +64,7 @@ public string AddTwoNumbers(int number1, int number2)
 ```
 
 ## Como invocar el método del propio script
-Para poder invocar o llamar el método del propio script solo se debe escribir el nombre del método y el paréntesis. En caso del que el método requiera parámetro dentro del paréntesis introducir los datos con sus tipos correspondientes.
+Para poder invocar o llamar el método del propio script solo se debe escribir el nombre del método y el paréntesis. En caso del que el método requiera parámetro dentro del paréntesis introducir los datos con su tipo correspondientes.
 
 Sintaxis
 ```c#
