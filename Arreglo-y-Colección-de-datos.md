@@ -22,7 +22,7 @@ tipoDeDato[] nombreDelArreglo = new tipoDeDato[cantidadDeElementos];
 
 Podemos agregar información a un arreglo (array) de varias formas, esto dependiendo de la forma declarada.
 
-Sintaxis
+_Sintaxis_
 ```C#
     // Declaración de un arreglo de tipo int
     //después asignando el tamaño del arreglo y contenido.
@@ -42,7 +42,7 @@ Sintaxis
 ## Acceso al elemento de un arreglo
 Se puede acceder el elemento especifico de un arreglo a través de la posición (numero de índice).
 
-Sintaxis
+_Sintaxis_
 ```C#
     int[] numbers = new int[5] { 1, 3, 5, 7, 9 };
    
@@ -53,7 +53,7 @@ Sintaxis
 ## Reasignar el valor del elemento de un arreglo
 Se puede cambiar el valor de un dato del elemento especifico de un arreglo igualmente a través de la posición (numero de índice).
 
-Sintaxis
+_Sintaxis_
 ```C#
     int[] numbers = new int[5] { 1, 3, 5, 7, 9 };
    
@@ -64,7 +64,7 @@ Sintaxis
 ## Longitud de matriz de C#
 La propiedad Length de una matriz de C # se puede utilizar para obtener el número de elementos de una matriz en particular.
 
-Sintaxis
+_Sintaxis_
 ```C#
     int[] numbers = new int[5] { 1, 3, 5, 7, 9 };
 
@@ -79,7 +79,7 @@ Se podrá recorrer todos los elementos de un matriz utilizando Loop (Bucle). Los
 * while
 * do while
 
-Sintaxis de **for**
+_Sintaxis de **for**_
 ```C#
     int[] numbers = new int[5] { 1, 3, 5, 7, 9 };
   
@@ -89,7 +89,7 @@ Sintaxis de **for**
     }
 ```
 
-Sintaxis de **foreach**
+_Sintaxis de **foreach**_
 ```C#
     int[] numbers = new int[5] { 1, 3, 5, 7, 9 };
   
@@ -99,7 +99,7 @@ Sintaxis de **foreach**
     }
 ```
 
-Sintaxis de **while**
+_Sintaxis de **while**_
 ```C#
     int[] numbers = new int[5] { 1, 3, 5, 7, 9 };
   
@@ -112,7 +112,7 @@ Sintaxis de **while**
     }
 ```
 
-Sintaxis de **do while**
+_Sintaxis de **do while**_
 ```C#
     int[] numbers = new int[5] { 1, 3, 5, 7, 9 };
   
@@ -144,7 +144,7 @@ Almacene una única lista de elemento de un tipo de datos similar. Su almacenami
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | **Elemento** | 15 | 12 | 0 | 59 | 2 |
 
-Sintaxis de vector
+_Sintaxis de vector_
 ```C#
     int[] numbers = new int[5] { 15, 12, 0, 59, 2 };
   
@@ -161,7 +161,7 @@ Almacene una "lista de listas" de elemento de un tipo de datos similar. Su almac
 | **1** | 100| 41 | 7 | 19 | 62 |
 | **2** | 77 | 92 | 2 | 66 | 3 |
 
-Sintaxis de matriz
+_Sintaxis de matriz_
 ```C#
     int[,] numbers = new int[3,5] {{ 15, 12, 0, 59, 2 }, 
                                    { 100, 41, 7, 19, 62 },
