@@ -77,7 +77,7 @@ public class Script : MonoBehaviour
     private void Start()
     {
         //Invocando el método PrintFullName
-        PrintFullName();
+        PrintFullName("Armando", "Carpa");
 
         //Invocando el método AddTwoNumbers
         int number = AddTwoNumbers(5, 12);
