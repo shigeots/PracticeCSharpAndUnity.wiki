@@ -175,5 +175,33 @@ _Sintaxis de matriz_
 # Colección de datos
 
 ## Lista (List)
+La lista son una colección de datos (variables o clases) del mismo tipo, como los arreglos, a diferencia de que en una lista es más simple y fácil de trabajar. Por ejemplo podemos añadir y quitar datos fácilmente y cuando desea, también no tiene que crear una Lista con un tamaño específico, se expandirá automáticamente para ajustarse a la cantidad de elementos a medida que los agregue.
+
+## Estructura
+```
+List <tipoDeDato> nombreDeLaLista = new List <tipoDeDato>();
+```
+
+* **tipoDeDato**: El tipo de dato que desea almacenar en la lista. Ejemplo int, string, float, una clase, etc.
+* **nombreDeLaLista**: El nombre de la lista.
+
+## Declaración e inicialización de una lista
+
+Podemos crear una lista de varias formas, esto dependiendo de la forma que desea declarar.
+
+_Sintaxis_
+```C#
+    // Declaración de una lista de tipo int
+    //después asignando el contenido.
+    List<int> list1;
+    list1 = new List<int>() { 1, 3, 5, 7, 9 };
+
+    // Inicializando una lista de tipo int con su contenido.
+    List<int> list2 = new List<int>() { 1, 3, 5, 7, 9 };
+
+    // Inicializando una lista sin contenido.
+    List<int> list3 = new List<int>();
+
+```
 
 #### [Volver](https://github.com/shigeots/PracticeCSharpAndUnity/wiki)
