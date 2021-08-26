@@ -1,69 +1,67 @@
-# Matriz y Colección de datos
-Cualquier Software independientemente del lenguaje en la cual la estemos desarrollando, requiere manipular un conjunto de datos. Una manera de manejar los datos similares de una manera es eficaz es almacenándolos en un matriz o colección.
+# Arreglo y colección de datos
+Cualquier Software independientemente del lenguaje en la cual la estemos desarrollando, requiere manipular un conjunto de datos. Una manera de manejar los datos similares de una manera eficaz es almacenándolos en un arreglo o colección.
 
-Las matrices son muy útiles para crear y trabajar con un número fijo de objetos fuertemente tipados. Para obtener información sobre las matrices.
+Los arreglo también son un conjunto de variables o clases de mismo tipo. Cuando se crean el arreglo se especifica el tamaño del conjunto (cantidad de elementos del arreglo).
 
-Las colecciones proporcionan una manera más flexible de trabajar con grupos de objetos. A diferencia de las matrices, el grupo de objetos con el que trabaja puede aumentar y reducirse de manera dinámica a medida que cambian las necesidades de la aplicación. Para algunas colecciones, puede asignar una clave a cualquier objeto que incluya en la colección para, de este modo, recuperar rápidamente el objeto con la clave.
+Las colecciones proporcionan una manera más flexible de trabajar con grupos de datos (variables o clases). A diferencia de los arreglos, el grupo de datos con el que trabaja puede aumentar y reducirse de manera dinámica a medida que cambian las necesidades de la aplicación. Para algunas colecciones, puede asignar una clave a cualquier objeto que incluya en la colección para, de este modo, recuperar rápidamente el objeto con la clave.
 
-Una colección es una clase, por lo que debe declarar una instancia de la clase para poder agregar elementos a dicha colección.
+# Arreglo (Array)
+Arreglos son una estructura que almacena una o más datos (variables o clases) del mismo tipo. Puede declarar un arreglos mediante la especificación del tipo de sus elementos. Si quiere que el arreglo almacene elementos de cualquier tipo, puede especificar object como su tipo. Cada uno de estos elementos almacenados se identifica mediante un número al cual se llama índice. Así, para acceder al primer elemento del array habría que usar el índice cero, para el segundo el índice uno, para el tercero el índice dos, y así sucesivamente. La clase Array no se encuentra en el espacio de nombres System.Collections, pero puede considerarse como una colección.
 
-## Matriz (Array)
-Matriz son una estructura que almacena una o más datos del mismo tipo. Puede declarar una matriz mediante la especificación del tipo de sus elementos. Si quiere que la matriz almacene elementos de cualquier tipo, puede especificar object como su tipo. Cada uno de estos elementos almacenados se identifica mediante un número al cual se llama índice. Así, para acceder al primer elemento del array habría que usar el índice cero, para el segundo el índice uno, para el tercero el índice dos, y así sucesivamente. La clase Array no se encuentra en el espacio de nombres System.Collections, pero puede considerarse como una colección.
+Un arreglo puede ser indefinido el tamaño pero al especificar el tamaño esta utilizando menos recursos en la memoria. Una vez asignado el tamaño no se puede cambiarlo.
 
-Una matriz puede ser indefinido el tamaño pero al especificar el tamaño esta utilizando menos recursos en la memoria. Una vez asignado el tamaño no se puede cambiarlo.
-
-### Estructura
+## Estructura
 ```
-tipoDeDato[] nombreDeMatriz = new tipoDeDato[cantidadDeElementos];
+tipoDeDato[] nombreDelArreglo = new tipoDeDato[cantidadDeElementos];
 ```
-* **tipoDeDato**: El tipo de dato que desea almacenar en el matriz. Ejemplo int, string, float, una clase, etc.
-* **nombreDeMatriz**: El nombre de matriz.
-* **cantidadDeElementos**: Cantidad de elementos que va almacenar el matriz.
+* **tipoDeDato**: El tipo de dato que desea almacenar en el arreglo. Ejemplo int, string, float, una clase, etc.
+* **nombreDelArreglo**: El nombre del arreglo.
+* **cantidadDeElementos**: Cantidad de elementos que va almacenar en el arreglo.
 
-### Declaración e inicialización de una matriz
+## Declaración e inicialización de un arreglo
 
-Podemos agregar información a un matriz (array) de varias formas, esto dependiendo de la forma declarada.
+Podemos agregar información a un arreglo (array) de varias formas, esto dependiendo de la forma declarada.
 
 Sintaxis
 ```C#
-    // Declaración de una matriz(array) de tipo int
-    //después asignando el tamaño de matriz y contenido.
+    // Declaración de un arreglo de tipo int
+    //después asignando el tamaño del arreglo y contenido.
     int[] array1;
     array1 = new int[5] { 1, 3, 5, 7, 9 }
 
-    // Inicializando una matriz(array) de tipo int especificando el tamaño de array y su contenido.
+    // Inicializando un arreglo de tipo int especificando el tamaño y su contenido.
     int[] array2 = new int[5] { 1, 3, 5, 7, 9 };
 
-    // Inicializando de una matriz(array) de tipo int con su contenido pero sin especificar el tamaño.
+    // Inicializando de un arreglo de tipo int con su contenido pero sin especificar el tamaño.
     int[] array3 = new int[] { 1, 3, 5, 7, 9 };
 
     // Sintaxis alternativo.
     int[] array4 = { 1, 2, 3, 4, 5, 6 };
 ```
 
-### Acceso al elemento de una matriz
-Se puede acceder el elemento especifico de una matriz a través de la posición (numero de índice).
+## Acceso al elemento de un arreglo
+Se puede acceder el elemento especifico de un arreglo a través de la posición (numero de índice).
 
 Sintaxis
 ```C#
     int[] numbers = new int[5] { 1, 3, 5, 7, 9 };
    
-    int number1 = array[0]; //almacenamos en la variable number1 valor del elemento de posición 0, valor 1
-    int number2 = array[3]; //almacenamos en la variable number2 valor del elemento de posición 3, valor 7
+    int number1 = numbers[0]; //almacenamos en la variable number1 valor del elemento de posición 0, valor 1
+    int number2 = numbers[3]; //almacenamos en la variable number2 valor del elemento de posición 3, valor 7
 ```
 
-### Reasignar el valor del elemento de una matriz
-Se puede cambiar el valor de un dato del elemento especifico de una matriz igualmente a través de la posición (numero de índice).
+## Reasignar el valor del elemento de un arreglo
+Se puede cambiar el valor de un dato del elemento especifico de un arreglo igualmente a través de la posición (numero de índice).
 
 Sintaxis
 ```C#
     int[] numbers = new int[5] { 1, 3, 5, 7, 9 };
    
-    array[0] = 10; //el elemento de la posición 0 se cambio de valor 1 a 10
-    array[3] = 20; //el elemento de la posición 3 se cambio de valor 7 a 20
+    numbers[0] = 10; //el elemento de la posición 0 se cambio de valor 1 a 10
+    numbers[3] = 20; //el elemento de la posición 3 se cambio de valor 7 a 20
 ```
 
-### Longitud de matriz de C#
+## Longitud de matriz de C#
 La propiedad Length de una matriz de C # se puede utilizar para obtener el número de elementos de una matriz en particular.
 
 Sintaxis
@@ -74,7 +72,7 @@ Sintaxis
     int numberOfElements = numbers.Length;
 ```
 
-### Recorrer todos los elementos
+## Recorrer todos los elementos
 Se podrá recorrer todos los elementos de un matriz utilizando Loop (Bucle). Los bucles que se podrá utilizar son los siguientes:
 * for
 * foreach
@@ -129,5 +127,19 @@ Sintaxis de **do while**
 ```
 
 >Para recorredor todos los elementos de una matriz sin una condición para el finalizar el bucle se recomienda utilizar el for o foreach.
+
+## Arreglo multidimensional
+
+* Arreglo de una dimensión se conoce como **vector**.
+* Arreglo de dos dimensiones como **matriz**.
+* Arreglo con tres dimensiones conocido como arreglo tridimensional.
+* Arreglo con mas de tres dimensiones arreglo multidimensional.
+
+Los ejemplos que hemos visto hasta ahora, son vectores serian arreglos unidimensional.
+
+
+# Colección de datos
+
+## Lista (List)
 
 #### [Volver](https://github.com/shigeots/PracticeCSharpAndUnity/wiki)
