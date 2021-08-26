@@ -229,7 +229,7 @@ string filePath = @"C:\temp\nuevo_archivo.txt";
 ```
 
 ## Variable tipo var
-Var es una variable de tipo implícito tiene la peculiaridad de que cuando se declarar puede contener cualquier tipo, se le defina el tipo cuando asigne el valor a la variable. Este variable fue introducido a partir de la versión C# 3.0.
+Var es una variable de tipo implícito tiene la peculiaridad de que cuando se declara puede contener cualquier tipo, se le defina el tipo cuando asigne el valor a la variable. Este variable fue introducido a partir de la versión C# 3.0.
 
 La variable var es una variable local significa que solo puede existir dentro de un método, no a nivel de clase, donde siempre se debe especificar el tipo.
 
