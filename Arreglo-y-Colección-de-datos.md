@@ -204,4 +204,17 @@ _Sintaxis_
 
 ```
 
+## Agregar nuevo elemento en la lista
+
+Podemos agregar elemento a la lista utilizando **Add**.
+
+_Sintaxis_
+```C#
+    List<int> numbers = new List<int>();
+
+    numbers.Add(5);   //Agrego el elemento 5 en la lista
+    numbers.Add(24);  //Agrego el elemento 24 en la lista
+    numbers.Add(13);  //Agrego el elemento 13 en la lista
+```
+
 #### [Volver](https://github.com/shigeots/PracticeCSharpAndUnity/wiki)
