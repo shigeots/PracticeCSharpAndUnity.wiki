@@ -137,7 +137,40 @@ Sintaxis de **do while**
 
 Los ejemplos que hemos visto previamente, son vectores que serian arreglos unidimensional.
 
+### Vector
+Almacene una única lista de elemento de un tipo de datos similar. Su almacenamiento es horizontal. Representar varios elementos de datos como una lista en fila.
 
+| **Índice** | **0** | **1** | **2** | **3** | **4** |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| **Elemento** | 15 | 12 | 0 | 59 | 2 |
+
+Sintaxis de vector
+```C#
+    int[] numbers = new int[5] { 15, 12, 0, 59, 2 };
+  
+    Debug.Log(numbers[2]); //imprime 0
+    Debug.Log(numbers[4]); //imprime 2
+```
+
+### Matriz
+Almacene una "lista de listas" de elemento de un tipo de datos similar. Su almacenamiento es vertical y horizontal. Representa los elementos de datos como una tabla que consta de filas y columnas.
+
+| **Índice** | **0** | **1** | **2** | **3** | **4** |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| **0** | 15 | 12 | 0 | 59 | 2 |
+| **1** | 100| 41 | 7 | 19 | 62 |
+| **2** | 77 | 92 | 2 | 66 | 3 |
+
+Sintaxis de matriz
+```C#
+    int[,] numbers = new int[3,5] {{ 15, 12, 0, 59, 2 }, 
+                                   { 100, 41, 7, 19, 62 },
+                                   { 77, 92, 2, 66, 3 }};
+  
+    Debug.Log(numbers[0,2]); //imprime 0
+    Debug.Log(numbers[0,4]); //imprime 2
+    Debug.Log(numbers[1,3]); //imprime 19
+```
 
 # Colección de datos
 
