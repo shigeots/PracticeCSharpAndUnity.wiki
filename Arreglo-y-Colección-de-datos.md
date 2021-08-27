@@ -181,9 +181,10 @@ La lista son una colección de datos (variables o clases) del mismo tipo, como l
 ```
 List <tipoDeDato> nombreDeLaLista = new List <tipoDeDato>();
 ```
-
+* **List**: List es una palabra reservada para crear una lista.
 * **tipoDeDato**: El tipo de dato que desea almacenar en la lista. Ejemplo int, string, float, una clase, etc.
 * **nombreDeLaLista**: El nombre de la lista.
+* **new**: new una palabra reservada para instanciar objetos.
 
 ## Declaración e inicialización de una lista
 
@@ -217,4 +218,29 @@ _Sintaxis_
     numbers.Add(13);  //Agrego el elemento 13 en la lista
 ```
 
+## Acceso al elemento de una lista
+Se puede acceder el elemento especifico de una lista como los arreglos a través de la posición (numero de índice). El índice de una lista igual que arreglo empieza desde cero.
+
+_Sintaxis_
+```C#
+    List<int> numbers = new List<int>() { 1, 3, 5, 7, 9 };
+
+    int number1 = numbers[0]; //almacenamos en la variable number1 valor del elemento de posición 0, valor 1
+    int number2 = numbers[3]; //almacenamos en la variable number2 valor del elemento de posición 3, valor 7
+
+```
+
+## Insertar un elemento de una lista
+Se puede insertar un nuevo elemento en la lista en una posición especifica (numero de índice) utilizando **Insert**.
+
+_Sintaxis_
+```C#
+    List<string> personNames = new List<string>();
+    personNames.Add("Armando");
+    personNames.Add("Kevin");
+
+    personNames.Insert(0, "Mario");
+
+```
+En el sintaxis primero se creo la lista de string llamado personNames después se agrego en la lista el elemento "Armando" y "Kevin" (en este orden). Finalmente se inserto un nuevo elemento "Mario" en la lista en la posición 0 (índice). De esta forma, la lista estaría formada por tres nombres: "Mario", "Armando" y "Kevin" (en este orden).
 #### [Volver](https://github.com/shigeots/PracticeCSharpAndUnity/wiki)
