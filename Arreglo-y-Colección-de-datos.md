@@ -245,7 +245,7 @@ _Sintaxis_
 En el sintaxis primero se creo la lista de string llamado personNames después se agrego en la lista el elemento "Armando" y "Kevin" (en este orden). Finalmente se inserto un nuevo elemento "Mario" en la lista en la posición 0 (índice). De esta forma, la lista estaría formada por tres nombres: "Mario", "Armando" y "Kevin" (en este orden).
 
 ## Eliminar un elemento especifico de una lista
-Se puede eliminar nuevo elemento especifico en la lista utilizando **Remove**.
+Se puede eliminar un elemento especifico en la lista utilizando **Remove**.
 
 _Sintaxis_
 ```C#
@@ -263,4 +263,15 @@ _Sintaxis_
 > Si a la función Remove le pasamos un parámetro que no exista en nuestra lista, no ocurre nada.
 >
 > Si le pasamos un parámetro donde haga mas de dos elemento similares. Se eliminara el primero que encuentre. La búsqueda en la lista es ascendente.
+
+## Eliminar un elemento de una posición (índice) especifico de la lista
+Se puede eliminar elemento de una posición especifica en la lista utilizando **RemoveAt**.
+
+_Sintaxis_
+```C#
+    List<int> numbers = new List<int>() { 1, 3, 5, 7, 9 };
+
+    numbers.RemoveAt(3); //se elimino el elemento 7 de la lista.
+
+```
 #### [Volver](https://github.com/shigeots/PracticeCSharpAndUnity/wiki)
