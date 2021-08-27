@@ -207,7 +207,7 @@ _Sintaxis_
 
 ## Agregar nuevo elemento en la lista
 
-Podemos agregar elemento a la lista utilizando **Add**.
+Podemos agregar nuevo elemento al final de la lista utilizando **Add**.
 
 _Sintaxis_
 ```C#
@@ -231,7 +231,7 @@ _Sintaxis_
 ```
 
 ## Insertar un elemento de una lista
-Se puede insertar un nuevo elemento en la lista en una posición especifica (numero de índice) utilizando **Insert**.
+Se puede insertar un nuevo elemento en la lista en una posición (índice) especifico utilizando **Insert**.
 
 _Sintaxis_
 ```C#
@@ -243,4 +243,24 @@ _Sintaxis_
 
 ```
 En el sintaxis primero se creo la lista de string llamado personNames después se agrego en la lista el elemento "Armando" y "Kevin" (en este orden). Finalmente se inserto un nuevo elemento "Mario" en la lista en la posición 0 (índice). De esta forma, la lista estaría formada por tres nombres: "Mario", "Armando" y "Kevin" (en este orden).
+
+## Eliminar un elemento especifico de una lista
+Se puede eliminar nuevo elemento especifico en la lista utilizando **Remove**.
+
+_Sintaxis_
+```C#
+    List<int> numbers = new List<int>() { 1, 3, 5, 7, 9 };
+
+    numbers.Remove(3); //se elimino el elemento 3 de la lista.
+
+    List<string> names = new List<string>() { "Mario", "Armando", " Kevin" };
+
+    names.Remove("Kevin"); //se elimino el elemento Kevin en la lista.
+
+```
+> **Nota**
+> 
+> Si a la función Remove le pasamos un parámetro que no exista en nuestra lista, no ocurre nada.
+>
+> Si le pasamos un parámetro donde haga mas de dos elemento similares. Se eliminara el primero que encuentre. La búsqueda en la lista es ascendente.
 #### [Volver](https://github.com/shigeots/PracticeCSharpAndUnity/wiki)
