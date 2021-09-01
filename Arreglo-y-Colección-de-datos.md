@@ -293,7 +293,7 @@ _Sintaxis_
 ```C#
     List<int> numbers = new List<int>() { 1, 3, 5, 7, 9 };
 
-    numbers.Clear(); //se elimino todos los elementos de la lista.
+    Debug.Log(numbers.Count.ToString());   //Se imprime 5
 
 ```
 #### [Volver](https://github.com/shigeots/PracticeCSharpAndUnity/wiki)
