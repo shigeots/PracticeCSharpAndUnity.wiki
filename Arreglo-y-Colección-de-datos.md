@@ -262,7 +262,7 @@ _Sintaxis_
 > 
 > Si a la función Remove le pasamos un parámetro que no exista en nuestra lista, no ocurre nada.
 >
-> Si le pasamos un parámetro donde haga mas de dos elemento similares. Se eliminara el primero que encuentre. La búsqueda en la lista es ascendente.
+> Si le pasamos un parámetro la cual hay mas de dos elemento de mismo valor. Se eliminara el primero que encuentre. La búsqueda en la lista es ascendente.
 
 ## Eliminar un elemento de una posición (índice) especifico de la lista
 Se puede eliminar elemento de una posición especifica en la lista utilizando **RemoveAt**.
