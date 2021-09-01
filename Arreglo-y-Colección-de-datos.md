@@ -61,19 +61,19 @@ _Sintaxis_
     numbers[3] = 20; //el elemento de la posición 3 se cambio de valor 7 a 20
 ```
 
-## Longitud de matriz de C#
-La propiedad Length de una matriz de C # se puede utilizar para obtener el número de elementos de una matriz en particular.
+## Longitud del arreglo de C#
+La propiedad **Length** de un arreglo de C # se puede utilizar para obtener el número de elementos de un arreglo en particular.
 
 _Sintaxis_
 ```C#
     int[] numbers = new int[5] { 1, 3, 5, 7, 9 };
 
-    //asigna al variable numberOfElements el valor de la cantidad de elementos de la matriz numbers
+    //asigna al variable numberOfElements el valor de la cantidad de elementos del arreglo numbers
     int numberOfElements = numbers.Length;
 ```
 
 ## Recorrer todos los elementos
-Se podrá recorrer todos los elementos de un matriz utilizando Loop (Bucle). Los bucles que se podrá utilizar son los siguientes:
+Se podrá recorrer todos los elementos de un arreglo utilizando Loop (Bucle). Los bucles que se podrá utilizar son los siguientes:
 * for
 * foreach
 * while
@@ -126,7 +126,7 @@ _Sintaxis de **do while**_
     while (position < numbers.Length);
 ```
 
->Para recorredor todos los elementos de una matriz sin una condición para el finalizar el bucle se recomienda utilizar el for o foreach.
+>Para recorredor todos los elementos de un arreglo sin una condición para el finalizar el bucle se recomienda utilizar el for o foreach.
 
 ## Arreglo multidimensional
 
@@ -272,6 +272,28 @@ _Sintaxis_
     List<int> numbers = new List<int>() { 1, 3, 5, 7, 9 };
 
     numbers.RemoveAt(3); //se elimino el elemento 7 de la lista.
+
+```
+
+## Eliminar todos los elementos de la lista
+Se puede eliminar todos los elementos de la lista utilizando **Clear**.
+
+_Sintaxis_
+```C#
+    List<int> numbers = new List<int>() { 1, 3, 5, 7, 9 };
+
+    numbers.Clear(); //se elimino todos los elementos de la lista.
+
+```
+
+## Longitud de la lista
+Se puede obtener la longitud(cantidad de elementos) de la lista utilizando **Count**.
+
+_Sintaxis_
+```C#
+    List<int> numbers = new List<int>() { 1, 3, 5, 7, 9 };
+
+    numbers.Clear(); //se elimino todos los elementos de la lista.
 
 ```
 #### [Volver](https://github.com/shigeots/PracticeCSharpAndUnity/wiki)
