@@ -72,7 +72,7 @@ _Sintaxis_
     int numberOfElements = numbers.Length;
 ```
 
-## Recorrer todos los elementos
+## Recorrer todos los elementos en el arreglo
 Se podrá recorrer todos los elementos de un arreglo utilizando Loop (Bucle). Los bucles que se podrá utilizar son los siguientes:
 * for
 * foreach
@@ -297,7 +297,7 @@ _Sintaxis_
 
 ```
 
-## Recorrer todos los elementos
+## Recorrer todos los elementos en la lista
 Se podrá recorrer todos los elementos de un arreglo utilizando Loop (Bucle). Los bucles que se podrá utilizar son los siguientes:
 * for
 * foreach
