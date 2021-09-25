@@ -108,7 +108,7 @@ _Sintaxis de **while**_
     while (position < numbers.Length)
     {
         Debug.Log(numbers[position]);
-        position ++;
+        position++;
     }
 ```
 
@@ -121,12 +121,12 @@ _Sintaxis de **do while**_
     do
     {
         Debug.Log(numbers[position]);
-        position ++;
+        position++;
     }
     while (position < numbers.Length);
 ```
 
->Para recorredor todos los elementos de un arreglo sin una condición para el finalizar el bucle se recomienda utilizar el for o foreach.
+>Para recorredor todos los elementos de un arreglo sin una condición para finalizar el bucle se recomienda utilizar el for o foreach.
 
 ## Arreglo multidimensional
 
@@ -296,4 +296,61 @@ _Sintaxis_
     Debug.Log(numbers.Count.ToString());   //Se imprime 5
 
 ```
+
+## Recorrer todos los elementos
+Se podrá recorrer todos los elementos de un arreglo utilizando Loop (Bucle). Los bucles que se podrá utilizar son los siguientes:
+* for
+* foreach
+* while
+* do while
+
+_Sintaxis de **for**_
+```C#
+    List<int> numbers = new List<int>() { 1, 3, 5, 7, 9 };
+
+    for(int i = 0; i < numbers.Count; i++)
+    {
+        Debug.Log(numbers[i].ToString());
+    }
+```
+
+_Sintaxis de **foreach**_
+```C#
+    List<int> numbers = new List<int>() { 1, 3, 5, 7, 9 };
+  
+    foreach(var number in numbers)
+    {
+        Debug.Log(number.ToString());
+    }
+```
+
+_Sintaxis de **while**_
+```C#
+    List<int> numbers = new List<int>() { 1, 3, 5, 7, 9 };
+  
+    int position = 0;
+
+    while (position < numbers.Count)
+    {
+        Debug.Log(numbers[position]);
+        position++;
+    }
+```
+
+_Sintaxis de **do while**_
+```C#
+    List<int> numbers = new List<int>() { 1, 3, 5, 7, 9 };
+  
+    int position = 0;
+
+    do
+    {
+        Debug.Log(numbers[position]);
+        position++;
+    }
+    while (position < numbers.Count);
+```
+>Para recorredor todos los elementos de una lista sin una condición para finalizar el bucle se recomienda utilizar el for o foreach.
+
+
 #### [Volver](https://github.com/shigeots/PracticeCSharpAndUnity/wiki)
