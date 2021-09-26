@@ -130,7 +130,7 @@ _Sintaxis de **do while**_
 
 >Para recorredor todos los elementos de un arreglo sin una condición para finalizar el bucle se recomienda utilizar el for o foreach.
 
-## Arreglo multidimensional
+## Dimensiones del arreglo
 
 * Arreglo de una dimensión se conoce como **vector**.
 * Arreglo de dos dimensiones como **matriz**.
