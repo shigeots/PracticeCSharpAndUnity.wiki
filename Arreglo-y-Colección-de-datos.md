@@ -497,7 +497,7 @@ Dictionary<tipoDeClave, tipoDeValor> nombreDelDiccionario = new Dictionary<tipoD
 
 ## Declaración de un diccionario
 
-Podemos crear un diccionario declarando de la forma mostrada previamente en Estructura. Se puede agregar nuevos elementos al diccionario utilizando el método **Add()**. También se puede inicializar un diccionario.
+Podemos crear un diccionario declarando de la forma mostrada previamente en Estructura o también se puede crearlo inicializando. Se puede agregar nuevos elementos al diccionario utilizando el método **Add()**.
 
 ![](https://lh3.googleusercontent.com/proxy/DlWuOCbQdcOM033nx5uA79Me9CwmZ2uE0dtL7HI5CSpsjSP2w1uVYiknPP4FX6YuT4pJrfAmSPENKErYu31NEE2WgZ0MBhEXYfmefa-Ce6bxOvVzH16u5E_3OA)
 
