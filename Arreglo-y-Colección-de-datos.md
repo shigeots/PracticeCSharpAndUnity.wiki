@@ -480,5 +480,55 @@ _Sintaxis_
 * **GetEnumerator:** permite usar enumeradores para recorrer la pila.
 * **Count:** indica cuantos elementos contiene.
 
+## Dictionary(Diccionario)
+El Dictionary es una colección(variables y objetos) que almacena los datos en dos partes: una clave y un valor. Se puede tomar el Dictionary como una lista de elementos donde cada uno de los elementos tendrá un identificador único para poder acceder. Para comprender mejor este comportamiento se puede asociar el Dictionary con unos casilleros enumerados, lo cual se puede entender que el contenido del casillero como valor y el numero del casillero como la clave. Así que al querer encontrar el contenido especifico debe buscar a través del numero del casillero.
+
+![](https://thumbs.dreamstime.com/b/filas-de-los-armarios-del-metal-con-llaves-numeradas-las-etiquetas-rojas-para-almacenar-objetos-valor-y-posesiones-personales-en-151103192.jpg)
+
+## Estructura
+```
+Dictionary<tipoDeClave, tipoDeValor> nombreDelDiccionario = new Dictionary<tipoDeClave, tipoDeValor>();
+```
+* **Dictionary**: Dictionary es una palabra reservada para crear un diccionario.
+* **tipoDeClave**: El tipo de dato que desea almacenar en la clave. Ejemplo: int, string, float, una clase, etc.
+* **tipoDeValor**: El tipo de dato que desea almacenar en la valor. Ejemplo: int, string, float, una clase, etc.
+* **nombreDelDiccionario**: El nombre del diccionario.
+* **new**: new una palabra reservada para instanciar objetos.
+
+## Declaración de un diccionario
+
+Podemos crear un diccionario declarando de la forma mostrada previamente en Estructura. Se puede agregar nuevos elementos al diccionario utilizando el método **Add()**. También se puede inicializar un diccionario.
+
+![](https://lh3.googleusercontent.com/proxy/DlWuOCbQdcOM033nx5uA79Me9CwmZ2uE0dtL7HI5CSpsjSP2w1uVYiknPP4FX6YuT4pJrfAmSPENKErYu31NEE2WgZ0MBhEXYfmefa-Ce6bxOvVzH16u5E_3OA)
+
+_Sintaxis_
+```C#
+    // Primera forma para crear un diccionario
+    // Declaración de un diccionario
+    Dictionary<int, string> students = new Dictionary<int, string>();
+
+    // Agregando nuevos elementos en el diccionario
+    students.Add(101,"Armando Carpa");
+    students.Add(102,"Erick Manani");
+    students.Add(103,"Saitama");
+    students.Add(104,"Alex Russo");
+
+    // Imprimiendo el valor del elemento especifico a través de la clave
+    Debug.Log(students[103]);
+
+    // Segunda forma para crear un diccionario
+    // Inicialización de un diccionario
+    Dictionary<string, string> countries = new Dictionary<string, string>()
+    {
+        { "ARG", "Argentina" },
+        { "BRA", "Brasil"},
+        { "BOL", "Bolivia" },
+        { "CHI", "Chile" }
+    };
+
+    // Imprimiendo el valor del elemento especifico a través de la clave
+    Debug.Log(countries["BOL"]);
+```
+
 
 #### [Volver](https://github.com/shigeots/PracticeCSharpAndUnity/wiki)
