@@ -134,8 +134,8 @@ _Sintaxis de **do while**_
 
 * Arreglo de una dimensión se conoce como **vector**.
 * Arreglo de dos dimensiones como **matriz**.
-* Arreglo con tres dimensiones conocido como arreglo tridimensional.
-* Arreglo con mas de tres dimensiones arreglo multidimensional.
+* Arreglo con tres dimensiones conocido como **arreglo tridimensional**.
+* Arreglo con mas de tres dimensiones como **arreglo multidimensional**.
 
 Los ejemplos que hemos visto previamente, son vectores que serian arreglos unidimensional.
 
