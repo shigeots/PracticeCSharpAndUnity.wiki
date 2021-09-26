@@ -400,6 +400,13 @@ _Sintaxis_
     personName = customersWaiting.Dequeue();
     Debug.Log(personName);
 
+    // Manera de recorrer toda la cola utilizando while
+    /*
+    while(customersWaiting.Count > 0)
+    {
+        Debug.Log(customersWaiting.Dequeue());
+    }
+    */
 ```
 **Algunos de los otros métodos que tiene Queue:**
 
