@@ -424,7 +424,7 @@ _Sintaxis_
 ## Stack(Pila)
 El Stack es una estructura dinámica de colección(variables y objetos) que almacena los elementos en estilo LIFO (Last Input First Output). Se puede tomar el Stack como una pila de elementos significa de que el ultimo elemento en entrar es el primero en salir. Para comprender mejor este comportamiento se puede asociar el Stack con una pila de platos, al apilar los platos van poniendo el nuevo plato encima del plato anterior. Cuando desea sacar un plato de la pila se saca desde la parte superior, el ultimo plato que se a colocado.
 
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFD3JJEGQ_zEbYLhvX7oOUKFz4wxFMw2FuxtnblYR77zzOLuLIzdy76H0Yci44ParfwwQ&usqp=CAU)
+![](https://media.istockphoto.com/vectors/empty-white-ceramic-plate-in-stack-isolated-clean-kitchenware-vector-vector-id589418390?b=1&k=20&m=589418390&s=170667a&w=0&h=SpszpIbrku2_z5fZJ1l1COh3vxCILnzt-kxmoW7AqR8=)
 
 ## Estructura
 ```
