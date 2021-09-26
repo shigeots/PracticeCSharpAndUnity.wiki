@@ -10,6 +10,8 @@ Arreglos son una estructura que almacena una o más datos (variables o clases) d
 
 Un arreglo puede ser indefinido el tamaño pero al especificar el tamaño esta utilizando menos recursos en la memoria. Una vez asignado el tamaño no se puede cambiarlo.
 
+![](https://live.staticflickr.com/65535/48055375543_22e7456e39_b.jpg)
+
 ## Estructura
 ```
 tipoDeDato[] nombreDelArreglo = new tipoDeDato[cantidadDeElementos];
@@ -140,6 +142,10 @@ Los ejemplos que hemos visto previamente, son vectores que serian arreglos unidi
 ### Vector
 Almacene una única lista de elemento de un tipo de datos similar. Su almacenamiento es horizontal. Representar varios elementos de datos como una lista en fila.
 
+![](https://www.hebergementwebs.com/image/17/17f3fd25e2f4b91de8c0491c7ced9837.jpg/python-tableaux-5.jpg)
+
+#### Ejemplo de vector
+
 | **Índice** | **0** | **1** | **2** | **3** | **4** |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | **Elemento** | 15 | 12 | 0 | 59 | 2 |
@@ -154,6 +160,10 @@ _Sintaxis de vector_
 
 ### Matriz
 Almacene una "lista de listas" de elemento de un tipo de datos similar. Su almacenamiento es vertical y horizontal. Representa los elementos de datos como una tabla que consta de filas y columnas.
+
+![](https://www.decodejava.com/csharp-two-dimensional-array.png)
+
+#### Ejemplo de matriz
 
 | **Índice** | **0** | **1** | **2** | **3** | **4** |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -368,6 +378,8 @@ Queue<tipoDeDato> nombreDeLaCola = new Queue<tipoDeDato>();
 ## Declaración de una cola
 
 Podemos crear una cola declarando de la forma mostrada previamente en Estructura. Se puede agregar nuevos elementos al final de la cola utilizando el método **Enqueue()**. Y se puede extraer el elemento que se encuentra al principio de la cola utilizando el método **Dequeue()**.
+
+![](https://miro.medium.com/max/1400/1*6-a3WLzlBX5FbR2bggmkKw.png)
 
 _Sintaxis_
 ```C#
