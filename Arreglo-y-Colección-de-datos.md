@@ -364,7 +364,7 @@ _Sintaxis de **do while**_
 
 
 ## Queue(Cola)
-El Queue es un tipo especial de colección(variables y objetos) que almacena los elementos en estilo FIFO (First In First Out). Significa que el primer elemento que ingresa a la cola es el primer elemento que sale. Para recordar este comportamiento se puede asociar la Queue con la fila de espera que se debe hacer en un banco para realizar una consignación. En ese caso, el cajero atiende en el orden en que llegan las personas a la cola.
+El Queue es un tipo especial de colección(variables y objetos) que almacena los elementos en estilo FIFO (First In First Out). Se puede tomar el Queue como una fila significa de que el primer elemento que ingresa a la cola es el primer elemento que sale. Para recordar este comportamiento se puede asociar la Queue con una fila de espera que se debe hacer en un banco para realizar una transacción en la caja. El cajero atiende en el orden en que llegan las personas a la cola.
 
 ## Estructura
 ```
