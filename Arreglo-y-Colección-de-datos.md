@@ -364,7 +364,9 @@ _Sintaxis de **do while**_
 
 
 ## Queue(Cola)
-El Queue es un tipo especial de colección dinámicas (variables y objetos) que almacena los elementos en estilo FIFO (First In First Out). Se puede tomar el Queue como una fila significa de que el primer elemento que ingresa a la cola es el primer elemento que sale. Para comprender mejor este comportamiento se puede asociar la Queue con una fila de espera que se debe hacer en un banco para realizar una transacción en la caja. El cajero atiende en el orden en que llegan las personas a la cola.
+El Queue es un tipo especial de colección dinámicas (variables y objetos) que almacena los elementos en estilo FIFO (First In First Out). Se puede tomar el Queue como una fila significa de que el primer elemento que ingresa a la cola es el primer elemento que sale. Para comprender mejor este comportamiento se puede asociar la Queue con una fila en el supermercado para pagar las compras en la caja. El cajero atiende en el orden en que llegan las personas a la cola.
+
+![](https://img.freepik.com/vector-gratis/gente-cole-esperando-pagar_52683-16599.jpg?size=626&ext=jpg)
 
 ## Estructura
 ```
@@ -420,7 +422,9 @@ _Sintaxis_
 * **Count:** indica cuantos elementos contiene.
 
 ## Stack(Pila)
-El Stack es una estructura dinámica de colección(variables y objetos) que almacena los elementos en estilo LIFO (Last Input First Output). Se puede tomar el Stack como una pila de elementos significa de que el ultimo elemento en entrar es el primero en salir. Para comprender mejor este comportamiento se puede asociar el Stack con una pila de platos, al apilar los platos van poniendo el nuevo plato encima del plato anterior. Cunado desea sacar un plato de la pila se saca desde la parte superior el ultimo plato que se a colocado .
+El Stack es una estructura dinámica de colección(variables y objetos) que almacena los elementos en estilo LIFO (Last Input First Output). Se puede tomar el Stack como una pila de elementos significa de que el ultimo elemento en entrar es el primero en salir. Para comprender mejor este comportamiento se puede asociar el Stack con una pila de platos, al apilar los platos van poniendo el nuevo plato encima del plato anterior. Cuando desea sacar un plato de la pila se saca desde la parte superior, el ultimo plato que se a colocado.
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFD3JJEGQ_zEbYLhvX7oOUKFz4wxFMw2FuxtnblYR77zzOLuLIzdy76H0Yci44ParfwwQ&usqp=CAU)
 
 ## Estructura
 ```
