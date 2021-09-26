@@ -179,7 +179,7 @@ La lista son una colección de datos (variables o clases) del mismo tipo, como l
 
 ## Estructura
 ```
-List <tipoDeDato> nombreDeLaLista = new List <tipoDeDato>();
+List<tipoDeDato> nombreDeLaLista = new List<tipoDeDato>();
 ```
 * **List**: List es una palabra reservada para crear una lista.
 * **tipoDeDato**: El tipo de dato que desea almacenar en la lista. Ejemplo int, string, float, una clase, etc.
@@ -351,6 +351,60 @@ _Sintaxis de **do while**_
     while (position < numbers.Count);
 ```
 >Para recorredor todos los elementos de una lista sin una condición para finalizar el bucle se recomienda utilizar el for o foreach.
+
+## Queue(Cola)
+El Queue es un tipo especial de colección(variables y objetos) que almacena los elementos en estilo FIFO (First In First Out). Significa que el primer elemento que ingresa a la cola es el primer elemento que sale. Para recordar este comportamiento se puede asociar la Queue con la fila de espera que se debe hacer en un banco para realizar una consignación. En ese caso, el cajero atiende en el orden en que llegan las personas a la cola.
+
+## Estructura
+```
+Queue<tipoDeDato> nombreDeLaCola = new Queue<tipoDeDato>();
+```
+* **Queue**: Queue es una palabra reservada para crear una cola.
+* **tipoDeDato**: El tipo de dato que desea almacenar en la cola. Ejemplo int, string, float, una clase, etc.
+* **nombreDeLaCola**: El nombre de la cola.
+* **new**: new una palabra reservada para instanciar objetos.
+
+## Declaración de una cola
+
+Podemos crear una cola declarando de la forma mostrada previamente en Estructura. Se puede agregar nuevos elementos al final de la cola utilizando el método **Enqueue()**. Y se puede extraer el elemento que se encuentra al principio de la cola utilizando el método **Dequeue()**.
+
+_Sintaxis_
+```C#
+    // Declaración de una cola de tipo string
+    Queue<string> customersWaiting = new Queue<string>();
+
+    // Agregando nuevos elementos a la cola de tipo string
+    customersWaiting.Enqueue("Armando Carpa");
+    customersWaiting.Enqueue("Erick Manani");
+    customersWaiting.Enqueue("Saitama");
+    customersWaiting.Enqueue("Alex Russo");
+
+    // Extrayendo el elemento e imprimiendo en la consola
+    string personName = customersWaiting.Dequeue();
+    Debug.Log(personName);
+    personName = customersWaiting.Dequeue();
+    Debug.Log(personName);
+    personName = customersWaiting.Dequeue();
+    Debug.Log(personName);
+
+```
+>**Otros métodos de Queue:**
+>
+>Peek: mira el valor de la cabeza pero sin extraer.
+>
+>Clear: borra todo el contenido de la cola.
+>
+>Contains: indica si un cierto elemento está en la cola.
+>
+>GetType: para saber de que tipo son los elementos almacenados en la cola.
+>
+>ToString: devuelve el elemento actual convertido en un string.
+>
+>ToArray. devuelve toda la cola convertida en un array.
+>
+>GetEnumerator: permite usar enumeradores para recorrer la pila.
+>
+>Count: indica cuantos elementos contiene.
 
 
 #### [Volver](https://github.com/shigeots/PracticeCSharpAndUnity/wiki)
