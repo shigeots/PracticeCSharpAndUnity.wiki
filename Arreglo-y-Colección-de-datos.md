@@ -352,6 +352,7 @@ _Sintaxis de **do while**_
 ```
 >Para recorredor todos los elementos de una lista sin una condición para finalizar el bucle se recomienda utilizar el for o foreach.
 
+
 ## Queue(Cola)
 El Queue es un tipo especial de colección(variables y objetos) que almacena los elementos en estilo FIFO (First In First Out). Significa que el primer elemento que ingresa a la cola es el primer elemento que sale. Para recordar este comportamiento se puede asociar la Queue con la fila de espera que se debe hacer en un banco para realizar una consignación. En ese caso, el cajero atiende en el orden en que llegan las personas a la cola.
 
