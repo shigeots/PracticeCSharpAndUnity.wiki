@@ -420,7 +420,7 @@ _Sintaxis_
 * **Count:** indica cuantos elementos contiene.
 
 ## Stack(Pila)
-El Stack es una estructura dinámica de colección(variables y objetos) que almacena los elementos en estilo LIFO (Last Input First Output). Se puede tomar el Stack como una pila de elementos significa de que el ultimo elemento en entrar es primero en salir. Para recordar este comportamiento se puede asociar el Stack con una pila de platos, al apilar los platos van poniendo el nuevo plato encima del plato anterior. Cunado desea sacar un plato de la pila se saca desde la parte superior el ultimo plato que se a colocado .
+El Stack es una estructura dinámica de colección(variables y objetos) que almacena los elementos en estilo LIFO (Last Input First Output). Se puede tomar el Stack como una pila de elementos significa de que el ultimo elemento en entrar es el primero en salir. Para recordar este comportamiento se puede asociar el Stack con una pila de platos, al apilar los platos van poniendo el nuevo plato encima del plato anterior. Cunado desea sacar un plato de la pila se saca desde la parte superior el ultimo plato que se a colocado .
 
 ## Estructura
 ```
@@ -439,28 +439,29 @@ Podemos crear una pila declarando de la forma mostrada previamente en Estructura
 
 _Sintaxis_
 ```C#
-    // Declaración de una cola de tipo string
-    Queue<string> customersWaiting = new Queue<string>();
+    // Declaración de una pila de tipo string
+    Stack<string> plates = new Stack<string>();
+            
 
-    // Agregando nuevos elementos a la cola de tipo string
-    customersWaiting.Enqueue("Armando Carpa");
-    customersWaiting.Enqueue("Erick Manani");
-    customersWaiting.Enqueue("Saitama");
-    customersWaiting.Enqueue("Alex Russo");
+    // Agregando nuevos elementos a la pila de tipo string
+    plates.Push("Plate 1");
+    plates.Push("Plate 2");
+    plates.Push("Plate 3");
+    plates.Push("Plate 4");
 
     // Extrayendo el elemento e imprimiendo en la consola
-    string personName = customersWaiting.Dequeue();
-    Debug.Log(personName);
-    personName = customersWaiting.Dequeue();
-    Debug.Log(personName);
-    personName = customersWaiting.Dequeue();
-    Debug.Log(personName);
+    string plateName = plates.Pop();
+    Debug.Log(plateName);
+    personName = plates.Pop();
+    Debug.Log(plateName);
+    personName = plates.Pop();
+    Debug.Log(plateName);
 
-    // Manera de recorrer toda la cola utilizando while
+    // Manera de recorrer toda la pila utilizando while
     /*
-    while(customersWaiting.Count > 0)
+    while(plates.Count > 0)
     {
-        Debug.Log(customersWaiting.Dequeue());
+        Debug.Log(plates.Pop());
     }
     */
 ```
