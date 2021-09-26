@@ -530,5 +530,12 @@ _Sintaxis_
     Debug.Log(countries["BOL"]);
 ```
 
+**Algunos de los otros métodos que tiene Dictionary:**
+
+* **Add(T):** Agrega un elemento al diccionario.
+* **Add(TKey, TValue):** Agrega un elemento a partir de una llave y un valor.
+* **Contains(T):** Comprueba si un elemento existe en la colección.
+* **Remove(T):** Remueve la primera ocurrencia.
+* **Remove(TKey):** Remueve un elemento a través de su llave.
 
 #### [Volver](https://github.com/shigeots/PracticeCSharpAndUnity/wiki)
