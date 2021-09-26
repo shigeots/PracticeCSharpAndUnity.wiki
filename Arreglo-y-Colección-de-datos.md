@@ -16,7 +16,7 @@ Un arreglo puede ser indefinido el tamaño pero al especificar el tamaño esta u
 ```
 tipoDeDato[] nombreDelArreglo = new tipoDeDato[cantidadDeElementos];
 ```
-* **tipoDeDato**: El tipo de dato que desea almacenar en el arreglo. Ejemplo int, string, float, una clase, etc.
+* **tipoDeDato**: El tipo de dato que desea almacenar en el arreglo. Ejemplo: int, string, float, una clase, etc.
 * **nombreDelArreglo**: El nombre del arreglo.
 * **cantidadDeElementos**: Cantidad de elementos que va almacenar en el arreglo.
 
@@ -192,7 +192,7 @@ La lista son una colección de datos (variables o clases) del mismo tipo, como l
 List<tipoDeDato> nombreDeLaLista = new List<tipoDeDato>();
 ```
 * **List**: List es una palabra reservada para crear una lista.
-* **tipoDeDato**: El tipo de dato que desea almacenar en la lista. Ejemplo int, string, float, una clase, etc.
+* **tipoDeDato**: El tipo de dato que desea almacenar en la lista. Ejemplo: int, string, float, una clase, etc.
 * **nombreDeLaLista**: El nombre de la lista.
 * **new**: new una palabra reservada para instanciar objetos.
 
@@ -364,14 +364,14 @@ _Sintaxis de **do while**_
 
 
 ## Queue(Cola)
-El Queue es un tipo especial de colección(variables y objetos) que almacena los elementos en estilo FIFO (First In First Out). Se puede tomar el Queue como una fila significa de que el primer elemento que ingresa a la cola es el primer elemento que sale. Para recordar este comportamiento se puede asociar la Queue con una fila de espera que se debe hacer en un banco para realizar una transacción en la caja. El cajero atiende en el orden en que llegan las personas a la cola.
+El Queue es un tipo especial de colección dinámicas (variables y objetos) que almacena los elementos en estilo FIFO (First In First Out). Se puede tomar el Queue como una fila significa de que el primer elemento que ingresa a la cola es el primer elemento que sale. Para recordar este comportamiento se puede asociar la Queue con una fila de espera que se debe hacer en un banco para realizar una transacción en la caja. El cajero atiende en el orden en que llegan las personas a la cola.
 
 ## Estructura
 ```
 Queue<tipoDeDato> nombreDeLaCola = new Queue<tipoDeDato>();
 ```
 * **Queue**: Queue es una palabra reservada para crear una cola.
-* **tipoDeDato**: El tipo de dato que desea almacenar en la cola. Ejemplo int, string, float, una clase, etc.
+* **tipoDeDato**: El tipo de dato que desea almacenar en la cola. Ejemplo: int, string, float, una clase, etc.
 * **nombreDeLaCola**: El nombre de la cola.
 * **new**: new una palabra reservada para instanciar objetos.
 
@@ -416,6 +416,62 @@ _Sintaxis_
 * **GetType:** para saber de que tipo son los elementos almacenados en la cola.
 * **ToString:** devuelve el elemento actual convertido en un string.
 * **ToArray:** devuelve toda la cola convertida en un array.
+* **GetEnumerator:** permite usar enumeradores para recorrer la pila.
+* **Count:** indica cuantos elementos contiene.
+
+## Stack(Pila)
+El Stack es una estructura dinámica de colección(variables y objetos) que almacena los elementos en estilo LIFO (Last Input First Output). Se puede tomar el Stack como una pila de elementos significa de que el ultimo elemento en entrar es primero en salir. Para recordar este comportamiento se puede asociar el Stack con una pila de platos, al apilar los platos van poniendo el nuevo plato encima del plato anterior. Cunado desea sacar un plato de la pila se saca desde la parte superior el ultimo plato que se a colocado .
+
+## Estructura
+```
+Stack<tipoDeDato> nombreDeLaPila = new Stack<tipoDeDato>();
+```
+* **Stack**: Stack es una palabra reservada para crear una pila.
+* **tipoDeDato**: El tipo de dato que desea almacenar en la pila. Ejemplo: int, string, float, una clase, etc.
+* **nombreDeLaCola**: El nombre de la pila.
+* **new**: new una palabra reservada para instanciar objetos.
+
+## Declaración de una pila
+
+Podemos crear una pila declarando de la forma mostrada previamente en Estructura. Se puede agregar nuevos elementos al final de la pila utilizando el método **Push()**. Y se puede extraer el elemento que se encuentra al final de la pila utilizando el método **Pop()**.
+
+![](https://miro.medium.com/max/1400/1*fvo7eCYWQEjcXXy1AYAu2A.png)
+
+_Sintaxis_
+```C#
+    // Declaración de una cola de tipo string
+    Queue<string> customersWaiting = new Queue<string>();
+
+    // Agregando nuevos elementos a la cola de tipo string
+    customersWaiting.Enqueue("Armando Carpa");
+    customersWaiting.Enqueue("Erick Manani");
+    customersWaiting.Enqueue("Saitama");
+    customersWaiting.Enqueue("Alex Russo");
+
+    // Extrayendo el elemento e imprimiendo en la consola
+    string personName = customersWaiting.Dequeue();
+    Debug.Log(personName);
+    personName = customersWaiting.Dequeue();
+    Debug.Log(personName);
+    personName = customersWaiting.Dequeue();
+    Debug.Log(personName);
+
+    // Manera de recorrer toda la cola utilizando while
+    /*
+    while(customersWaiting.Count > 0)
+    {
+        Debug.Log(customersWaiting.Dequeue());
+    }
+    */
+```
+**Algunos de los otros métodos que tiene Stack:**
+
+* **Peek:** mira el valor de la cabeza pero sin desapilar.
+* **Clear:** borra todo el contenido de la pila.
+* **Contains:** indica si un cierto elemento está en la pila.
+* **GetType:** para saber de que tipo son los elementos almacenados en la pila.
+* **ToString:** devuelve el elemento actual convertido en un string.
+* **ToArray:** devuelve toda la pila convertida en un array.
 * **GetEnumerator:** permite usar enumeradores para recorrer la pila.
 * **Count:** indica cuantos elementos contiene.
 
